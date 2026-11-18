@@ -1,0 +1,15 @@
+{
+  "rows_raw": 23486,
+  "removed_missing_text": 845,
+  "removed_invalid_rating": 0,
+  "duplicate_full_rows": 1,
+  "removed_duplicate_text": 7,
+  "duplicate_text_groups_with_conflicting_labels": 0,
+  "rows_clean": 22634,
+  "missing_values_filled": {
+    "Title": 2966,
+    "Division Name": 13,
+    "Department Name": 13,
+    "Class Name": 13
+  }
+}

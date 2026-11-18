@@ -1,0 +1,76 @@
+{
+  "n_rows": 22634,
+  "rating_counts": {
+    "1": 821,
+    "2": 1548,
+    "3": 2823,
+    "4": 4908,
+    "5": 12534
+  },
+  "sentiment_counts": {
+    "negative": 2369,
+    "neutral": 2823,
+    "positive": 17442
+  },
+  "sentiment_percentages": {
+    "negative": 10.466554740655651,
+    "neutral": 12.472386674913846,
+    "positive": 77.0610585844305
+  },
+  "imbalance_ratio": 7.362600253271423,
+  "word_count": {
+    "overall": {
+      "mean": 60.19921357250155,
+      "median": 59.0,
+      "p95": 101.0,
+      "max": 115
+    },
+    "per_sentiment": {
+      "negative": {
+        "mean": 60.85605740818911,
+        "median": 60.0,
+        "p95": 100.0,
+        "max": 111
+      },
+      "neutral": {
+        "mean": 64.21820758058803,
+        "median": 64.0,
+        "p95": 102.0,
+        "max": 115
+      },
+      "positive": {
+        "mean": 59.459522990482746,
+        "median": 58.0,
+        "p95": 101.0,
+        "max": 115
+      }
+    }
+  },
+  "reviews_under_5_words": 34,
+  "department_counts": {
+    "Tops": 10046,
+    "Dresses": 6144,
+    "Bottoms": 3661,
+    "Intimate": 1650,
+    "Jackets": 1002,
+    "Trend": 118,
+    "Unknown": 13
+  },
+  "top_10_class_counts": {
+    "Dresses": 6144,
+    "Knits": 4625,
+    "Blouses": 2983,
+    "Sweaters": 1380,
+    "Pants": 1350,
+    "Jeans": 1103,
+    "Fine gauge": 1058,
+    "Skirts": 903,
+    "Jackets": 683,
+    "Lounge": 668
+  },
+  "recommended_rate_by_sentiment": {
+    "negative": 0.046010975094976786,
+    "neutral": 0.41445270988310307,
+    "positive": 0.9892787524366472
+  }
+}

@@ -1,0 +1,53 @@
+# ── Python caches ────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# ── Virtual environment ───────────────────────────────────────────────────────
+.venv/
+
+# ── Build / packaging artefacts ───────────────────────────────────────────────
+*.egg-info/
+dist/
+build/
+*.egg
+MANIFEST
+
+# ── Test / coverage caches ────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Environment / secrets ─────────────────────────────────────────────────────
+.env
+.streamlit/secrets.toml
+
+# ── OS artefacts ─────────────────────────────────────────────────────────────
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# ── IDE folders (keep shared settings; ignore personal/local caches) ──────────
+.idea/
+*.iml
+.vscode/settings.json
+.vscode/launch.json
+
+# ── Raw and processed data (large files, never commit) ───────────────────────
+data/raw/*
+!data/raw/.gitkeep
+
+data/processed/*
+!data/processed/.gitkeep
+
+# ── Trained model files (can be large; regenerate from code) ─────────────────
+models/*
+!models/.gitkeep
+
+# Note: data/sample and reports/figures are intentionally NOT ignored —
+# small sample CSVs and saved chart images are safe to commit.
