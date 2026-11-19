@@ -1,0 +1,94 @@
+{
+  "rows": 22634,
+  "runtime_seconds": 52.75177219999932,
+  "mean_words_original": 60.19921357250155,
+  "mean_tokens_normalized": 30.41366970045065,
+  "vocabulary_size_original": 37720,
+  "vocabulary_size_normalized": 11167,
+  "empty_normalized_count": 0,
+  "empty_normalized_percentage": 0.0,
+  "reviews_containing_negation_words": 12264,
+  "reviews_that_would_lose_negation_with_default_stopwords": 12264,
+  "top_20_normalized_tokens": [
+    {
+      "token": "not",
+      "count": 18298
+    },
+    {
+      "token": "but",
+      "count": 16549
+    },
+    {
+      "token": "dress",
+      "count": 12122
+    },
+    {
+      "token": "fit",
+      "count": 10886
+    },
+    {
+      "token": "size",
+      "count": 10393
+    },
+    {
+      "token": "love",
+      "count": 10314
+    },
+    {
+      "token": "wear",
+      "count": 9833
+    },
+    {
+      "token": "look",
+      "count": 9317
+    },
+    {
+      "token": "top",
+      "count": 8353
+    },
+    {
+      "token": "very",
+      "count": 8214
+    },
+    {
+      "token": "like",
+      "count": 7744
+    },
+    {
+      "token": "color",
+      "count": 7143
+    },
+    {
+      "token": "great",
+      "count": 6125
+    },
+    {
+      "token": "too",
+      "count": 6057
+    },
+    {
+      "token": "would",
+      "count": 5435
+    },
+    {
+      "token": "small",
+      "count": 5434
+    },
+    {
+      "token": "order",
+      "count": 4974
+    },
+    {
+      "token": "get",
+      "count": 4945
+    },
+    {
+      "token": "fabric",
+      "count": 4885
+    },
+    {
+      "token": "make",
+      "count": 4277
+    }
+  ]
+}

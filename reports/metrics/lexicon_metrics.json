@@ -1,0 +1,302 @@
+{
+  "thresholds": {
+    "vader_default": 0.05,
+    "textblob_default": 0.05,
+    "threshold_grid": [
+      0.05,
+      0.1,
+      0.2,
+      0.3
+    ],
+    "note": "0.05 follows the VADER authors' convention and is reused for TextBlob for comparability; it is not tuned."
+  },
+  "split": {
+    "test_size": 0.2,
+    "train_rows": 18107,
+    "test_rows": 4527,
+    "random_state": 42,
+    "stratified": true
+  },
+  "metrics_by_subset": {
+    "full": {
+      "VADER": {
+        "accuracy": 0.7821419104002828,
+        "macro_f1": 0.4242509996960475,
+        "weighted_f1": 0.7227158922321325,
+        "per_class": {
+          "negative": {
+            "precision": 0.46551724137931033,
+            "recall": 0.2621359223300971,
+            "f1": 0.33540372670807456,
+            "support": 2369
+          },
+          "neutral": {
+            "precision": 0.3132075471698113,
+            "recall": 0.029401346085724405,
+            "f1": 0.05375647668393782,
+            "support": 2823
+          },
+          "positive": {
+            "precision": 0.8081293082956976,
+            "recall": 0.9746015365210412,
+            "f1": 0.8835927956961301,
+            "support": 17442
+          }
+        },
+        "confusion_matrix": [
+          [
+            621,
+            81,
+            1667
+          ],
+          [
+            371,
+            83,
+            2369
+          ],
+          [
+            342,
+            101,
+            16999
+          ]
+        ],
+        "n_samples": 22634
+      },
+      "TextBlob": {
+        "accuracy": 0.7593443492091544,
+        "macro_f1": 0.4243931518191928,
+        "weighted_f1": 0.7174551970559564,
+        "per_class": {
+          "negative": {
+            "precision": 0.47368421052631576,
+            "recall": 0.15576192486281132,
+            "f1": 0.23443456162642948,
+            "support": 2369
+          },
+          "neutral": {
+            "precision": 0.2326764144945963,
+            "recall": 0.12964930924548354,
+            "f1": 0.1665150136487716,
+            "support": 2823
+          },
+          "positive": {
+            "precision": 0.811162607237945,
+            "recall": 0.9432404540763674,
+            "f1": 0.8722298801823772,
+            "support": 17442
+          }
+        },
+        "confusion_matrix": [
+          [
+            369,
+            434,
+            1566
+          ],
+          [
+            193,
+            366,
+            2264
+          ],
+          [
+            217,
+            773,
+            16452
+          ]
+        ],
+        "n_samples": 22634
+      }
+    },
+    "test": {
+      "VADER": {
+        "accuracy": 0.781974817760106,
+        "macro_f1": 0.4297388398722472,
+        "weighted_f1": 0.7235069763648484,
+        "per_class": {
+          "negative": {
+            "precision": 0.4929078014184397,
+            "recall": 0.29324894514767935,
+            "f1": 0.36772486772486773,
+            "support": 474
+          },
+          "neutral": {
+            "precision": 0.21818181818181817,
+            "recall": 0.021238938053097345,
+            "f1": 0.03870967741935484,
+            "support": 565
+          },
+          "positive": {
+            "precision": 0.8088305489260144,
+            "recall": 0.9716169724770642,
+            "f1": 0.8827819744725189,
+            "support": 3488
+          }
+        },
+        "confusion_matrix": [
+          [
+            139,
+            14,
+            321
+          ],
+          [
+            73,
+            12,
+            480
+          ],
+          [
+            70,
+            29,
+            3389
+          ]
+        ],
+        "n_samples": 4527
+      },
+      "TextBlob": {
+        "accuracy": 0.7578970620720124,
+        "macro_f1": 0.4240527776589917,
+        "weighted_f1": 0.7172896159079325,
+        "per_class": {
+          "negative": {
+            "precision": 0.49411764705882355,
+            "recall": 0.17721518987341772,
+            "f1": 0.2608695652173913,
+            "support": 474
+          },
+          "neutral": {
+            "precision": 0.1918238993710692,
+            "recall": 0.1079646017699115,
+            "f1": 0.13816534541336353,
+            "support": 565
+          },
+          "positive": {
+            "precision": 0.8135677147808864,
+            "recall": 0.9420871559633027,
+            "f1": 0.8731234223462203,
+            "support": 3488
+          }
+        },
+        "confusion_matrix": [
+          [
+            84,
+            96,
+            294
+          ],
+          [
+            45,
+            61,
+            459
+          ],
+          [
+            41,
+            161,
+            3286
+          ]
+        ],
+        "n_samples": 4527
+      }
+    }
+  },
+  "mean_score_by_rating": {
+    "1": {
+      "vader_compound": 0.21307320341047503,
+      "textblob_polarity": 0.07991343412270874,
+      "n_reviews": 821
+    },
+    "2": {
+      "vader_compound": 0.398359496124031,
+      "textblob_polarity": 0.1231722254069697,
+      "n_reviews": 1548
+    },
+    "3": {
+      "vader_compound": 0.5429232376904003,
+      "textblob_polarity": 0.16718743061168662,
+      "n_reviews": 2823
+    },
+    "4": {
+      "vader_compound": 0.7506708638956806,
+      "textblob_polarity": 0.22726799121304603,
+      "n_reviews": 4908
+    },
+    "5": {
+      "vader_compound": 0.8578324636987393,
+      "textblob_polarity": 0.3039955479290835,
+      "n_reviews": 12534
+    }
+  },
+  "vader_textblob_agreement": {
+    "agreement_rate": 0.8861447380047716,
+    "cohens_kappa": 0.30735328459291467,
+    "crosstab": {
+      "negative": {
+        "negative": 414,
+        "neutral": 331,
+        "positive": 589
+      },
+      "neutral": {
+        "negative": 55,
+        "neutral": 80,
+        "positive": 130
+      },
+      "positive": {
+        "negative": 310,
+        "neutral": 1162,
+        "positive": 19563
+      }
+    }
+  },
+  "threshold_sensitivity_train": {
+    "0.05": {
+      "VADER": {
+        "accuracy": 0.7821836858673441,
+        "macro_f1": 0.4228145709308709
+      },
+      "TextBlob": {
+        "accuracy": 0.7597061909758657,
+        "macro_f1": 0.4244278995522597
+      }
+    },
+    "0.1": {
+      "VADER": {
+        "accuracy": 0.7820180040868172,
+        "macro_f1": 0.43107068105461854
+      },
+      "TextBlob": {
+        "accuracy": 0.7305461976031369,
+        "macro_f1": 0.42429180403284894
+      }
+    },
+    "0.2": {
+      "VADER": {
+        "accuracy": 0.7796432318992654,
+        "macro_f1": 0.4411934110837608
+      },
+      "TextBlob": {
+        "accuracy": 0.6046280444027172,
+        "macro_f1": 0.37899639527621626
+      }
+    },
+    "0.3": {
+      "VADER": {
+        "accuracy": 0.7757773236869719,
+        "macro_f1": 0.4488976595404485
+      },
+      "TextBlob": {
+        "accuracy": 0.4245871762301872,
+        "macro_f1": 0.28864849886996163
+      }
+    }
+  },
+  "input_text_comparison_test": {
+    "light": {
+      "VADER_macro_f1": 0.4297388398722472,
+      "TextBlob_macro_f1": 0.4240527776589917
+    },
+    "normalized": {
+      "VADER_macro_f1": 0.4263315372388797,
+      "TextBlob_macro_f1": 0.4280373263413018
+    }
+  },
+  "examples": {
+    "methods_disagree": 15,
+    "agree_but_both_wrong": 15
+  }
+}

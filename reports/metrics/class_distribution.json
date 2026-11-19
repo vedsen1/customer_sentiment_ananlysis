@@ -1,0 +1,16 @@
+{
+  "total_samples": 22634,
+  "counts": {
+    "negative": 2369,
+    "neutral": 2823,
+    "positive": 17442
+  },
+  "percentages": {
+    "negative": 10.466554740655651,
+    "neutral": 12.472386674913846,
+    "positive": 77.0610585844305
+  },
+  "imbalance_ratio_largest_to_smallest": 7.362600253271423,
+  "text_column": "text_normalized",
+  "target_column": "sentiment"
+}

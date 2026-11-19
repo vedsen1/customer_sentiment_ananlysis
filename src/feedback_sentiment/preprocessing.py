@@ -127,12 +127,12 @@ def _wordnet_pos(penn_tag: str) -> str:
     """Map Penn Treebank tags to the four WordNet part-of-speech values."""
     # WordNet needs a coarse POS category to lemmatize verbs and adjectives correctly.
     if penn_tag.startswith("J"):
-        return WordNetLemmatizer.ADJ
+        return "a"
     if penn_tag.startswith("V"):
-        return WordNetLemmatizer.VERB
+        return "v"
     if penn_tag.startswith("R"):
-        return WordNetLemmatizer.ADV
-    return WordNetLemmatizer.NOUN
+        return "r"
+    return "n"
 
 
 def _normalization_stages(

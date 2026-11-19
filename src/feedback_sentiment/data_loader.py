@@ -4,6 +4,7 @@ from pathlib import Path
 from typing import Any
 
 import pandas as pd
+from sklearn.model_selection import train_test_split
 
 from feedback_sentiment.config import (
     CLASS_COLUMN,
@@ -19,6 +20,8 @@ from feedback_sentiment.config import (
     REVIEW_ID_COLUMN,
     NORMALIZED_TEXT_COLUMN,
     PREPROCESSED_DATASET_PATH,
+    RANDOM_STATE,
+    TEST_SIZE,
     TEXT_COLUMN,
     TITLE_COLUMN,
     UNKNOWN_CATEGORY,
@@ -185,3 +188,17 @@ def load_preprocessed_reviews(
         if column in df.columns:
             df[column] = df[column].fillna("")
     return df
+
+
+def make_train_test_split(
+    df: pd.DataFrame, label_column: str = LABEL_COLUMN
+) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """Return one deterministic stratified split shared by all methods."""
+    # A shared fixed split lets lexicon and later ML methods compare identical reviews.
+    train_df, test_df = train_test_split(
+        df,
+        test_size=TEST_SIZE,
+        random_state=RANDOM_STATE,
+        stratify=df[label_column],
+    )
+    return train_df.copy(), test_df.copy()

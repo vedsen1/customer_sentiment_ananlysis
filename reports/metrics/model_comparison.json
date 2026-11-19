@@ -1,0 +1,216 @@
+{
+  "selection_metric": null,
+  "selection_reason": "The held-out test set is for final evaluation only. Model selection is based on training-only cross-validation.",
+  "test_samples": 4527,
+  "class_order": [
+    "negative",
+    "neutral",
+    "positive"
+  ],
+  "test_set_model_selection": false,
+  "cross_validation_selected_model": "Logistic Regression",
+  "cross_validation_macro_f1_means": {
+    "Multinomial Naive Bayes": 0.30544518524046743,
+    "Logistic Regression": 0.5623445419432035
+  },
+  "error_analysis": {
+    "Multinomial Naive Bayes": {
+      "error_count": 1018,
+      "required_error_directions": {
+        "neutral_as_positive": 554,
+        "neutral_as_negative": 8,
+        "positive_as_negative": 0,
+        "positive_as_neutral": 1,
+        "negative_as_positive": 450,
+        "negative_as_neutral": 5
+      },
+      "mean_review_word_count": 61.486247544204325,
+      "median_review_word_count": 60.0,
+      "examples": [
+        {
+          "error_category": "neutral_as_positive",
+          "review_id": 16579,
+          "rating": 3,
+          "predicted_class_probability": 0.9891617337604448,
+          "review_excerpt": "This is an easy-going weekend piece. it wrinkles a bit easily but it's comfy and swingy. i was a little confused about how to wear the shirt due to the open lace pattern (nude bra or nude cami?) i'm still not sure if it's appropriate to wear without a cami"
+        },
+        {
+          "error_category": "neutral_as_positive",
+          "review_id": 20992,
+          "rating": 3,
+          "predicted_class_probability": 0.9872964098097748,
+          "review_excerpt": "This is a very comfortable shirt    great basic to have in the wardrobe    it runs a little high on the sides"
+        },
+        {
+          "error_category": "neutral_as_negative",
+          "review_id": 19064,
+          "rating": 3,
+          "predicted_class_probability": 0.5991141133734904,
+          "review_excerpt": "I ordered this item when it was first advertised, fell in love with the unique pattern in the top and could hardly wait for it to get here. however when i received the top i was very disappointed, the fabric is cheap, the sleeves are tight and the overall product is of poor quality and poorly constructed. needless to say i returned it."
+        },
+        {
+          "error_category": "neutral_as_negative",
+          "review_id": 18868,
+          "rating": 3,
+          "predicted_class_probability": 0.5686764005619649,
+          "review_excerpt": "The dress arrived with two large buttons missing from the front complete with unraveling threads. the rest of the buttons are sewn on loosely, and in general, it's poor quality. ridiculous considering the price, very disappointed."
+        },
+        {
+          "error_category": "positive_as_neutral",
+          "review_id": 6980,
+          "rating": 4,
+          "predicted_class_probability": 0.43063511140095545,
+          "review_excerpt": "Cute romper, love the pattern but the material seems cheap and flimsy, and is staticky! for the price it should be better quality. also i'm fairly short and hits high on the leg. not sure how anyone taller could make it work."
+        },
+        {
+          "error_category": "negative_as_positive",
+          "review_id": 10327,
+          "rating": 2,
+          "predicted_class_probability": 0.9916022988044335,
+          "review_excerpt": "I am obsessed with denim and have two other pairs of ag jeans from retailer that i am very happy with. my recent preference has been for high-rise skinny jeans and decided to give these a try because of the versatile medium wash. when i tried these on in my normal size, they were so cute that i bought them full-priced. i could tell that the materia"
+        },
+        {
+          "error_category": "negative_as_positive",
+          "review_id": 15419,
+          "rating": 2,
+          "predicted_class_probability": 0.982934972416312,
+          "review_excerpt": "I absolutely fell in love with this dress in the store and immediately scooped it up in black. wore it 3-4 times on hot summer days and it was perfect! very comfortable, easy to throw on and dress up or down. i decided to hand wash instead of dry cleaning (as i usually do) and after hanging dry, it became significantly more translucent than it had "
+        },
+        {
+          "error_category": "negative_as_neutral",
+          "review_id": 9373,
+          "rating": 2,
+          "predicted_class_probability": 0.4647968581705952,
+          "review_excerpt": "I really wanted to like this top but unfortunately it was short and the sleeves were just too puffy. it did not look flattering and will be going back."
+        },
+        {
+          "error_category": "negative_as_neutral",
+          "review_id": 3805,
+          "rating": 2,
+          "predicted_class_probability": 0.4239348378292679,
+          "review_excerpt": "It was so cute in the pictures and i was looking for something to wear to my trip to europe so i purchased it but it really didn't live up to my expectations. i'm 5'3, 115 and got a s. it looked odd on me...a little too short on the bottom, a bit too big on top and overall i thought the material looked cheap for the price. i returned it."
+        }
+      ]
+    },
+    "Logistic Regression": {
+      "error_count": 803,
+      "required_error_directions": {
+        "neutral_as_positive": 356,
+        "neutral_as_negative": 81,
+        "positive_as_negative": 21,
+        "positive_as_neutral": 52,
+        "negative_as_positive": 188,
+        "negative_as_neutral": 105
+      },
+      "mean_review_word_count": 62.41718555417186,
+      "median_review_word_count": 62.0,
+      "examples": [
+        {
+          "error_category": "neutral_as_positive",
+          "review_id": 20992,
+          "rating": 3,
+          "predicted_class_probability": 0.9849268944148598,
+          "review_excerpt": "This is a very comfortable shirt    great basic to have in the wardrobe    it runs a little high on the sides"
+        },
+        {
+          "error_category": "neutral_as_positive",
+          "review_id": 16579,
+          "rating": 3,
+          "predicted_class_probability": 0.9849186339219868,
+          "review_excerpt": "This is an easy-going weekend piece. it wrinkles a bit easily but it's comfy and swingy. i was a little confused about how to wear the shirt due to the open lace pattern (nude bra or nude cami?) i'm still not sure if it's appropriate to wear without a cami"
+        },
+        {
+          "error_category": "neutral_as_negative",
+          "review_id": 20294,
+          "rating": 3,
+          "predicted_class_probability": 0.8701459193443619,
+          "review_excerpt": "Overall construction/craftmanship of skirt is poor- the dots were sewn in on the seam- some dots didn't lay flat on side by seam- looked like some dots were missing around the top part of skirt in back- ( very disappointed in the quality from retailer- my last 3 or so orders have been similar complaints with their items- sad!!!)"
+        },
+        {
+          "error_category": "neutral_as_negative",
+          "review_id": 18868,
+          "rating": 3,
+          "predicted_class_probability": 0.8426494457572296,
+          "review_excerpt": "The dress arrived with two large buttons missing from the front complete with unraveling threads. the rest of the buttons are sewn on loosely, and in general, it's poor quality. ridiculous considering the price, very disappointed."
+        },
+        {
+          "error_category": "positive_as_negative",
+          "review_id": 10329,
+          "rating": 4,
+          "predicted_class_probability": 0.6637470590465496,
+          "review_excerpt": "This is a gorgeous sweater but huge. and when i say huge, i mean gigantic. i'm usually a size large and i don't even think the small would be small enough. the cowl neck and fabric overall is great (although stretches out, which is why it becomes so overwhelming) but the sweater just hung on me like a short blanket. the armholes are very big - dece"
+        },
+        {
+          "error_category": "positive_as_negative",
+          "review_id": 16558,
+          "rating": 5,
+          "predicted_class_probability": 0.6501801861584604,
+          "review_excerpt": "This is a gorgeous blouse. the quality is on point. i was so disappointed because i had to return it.\nthe blouse was just a few inches too tight across the bust."
+        },
+        {
+          "error_category": "positive_as_neutral",
+          "review_id": 1544,
+          "rating": 4,
+          "predicted_class_probability": 0.6943355629307842,
+          "review_excerpt": "Got these in the red brick color, and unfortunately had to send them back. these are really cute and i loved the color and pattern, but they ran very small, and the cut between the legs and hips was odd. this may not have been a problem had i gone up at least one size. best to try them on if possible."
+        },
+        {
+          "error_category": "positive_as_neutral",
+          "review_id": 14770,
+          "rating": 4,
+          "predicted_class_probability": 0.6808332162178522,
+          "review_excerpt": "This sweater was gorgeous, however, i think it was to boxy for my figure. it had to go back as it was not flattering.i would recommend this product to someone with a taller slimmer figure. i'm 5'6 145 lbs."
+        },
+        {
+          "error_category": "negative_as_positive",
+          "review_id": 10146,
+          "rating": 1,
+          "predicted_class_probability": 0.9707865208385945,
+          "review_excerpt": "I saw this dress in the catalog and had to have it. when i went to the store it was sold out so i had them order and ship it to me in two sizes - my regular and one size larger. when i got them, i tried on my regular size first and it was just perfect! beautiful pattern and material. light and airy. sexy with the low-cut \"keyhole.\" i am sooo happy "
+        },
+        {
+          "error_category": "negative_as_positive",
+          "review_id": 10327,
+          "rating": 2,
+          "predicted_class_probability": 0.9590039479206994,
+          "review_excerpt": "I am obsessed with denim and have two other pairs of ag jeans from retailer that i am very happy with. my recent preference has been for high-rise skinny jeans and decided to give these a try because of the versatile medium wash. when i tried these on in my normal size, they were so cute that i bought them full-priced. i could tell that the materia"
+        },
+        {
+          "error_category": "negative_as_neutral",
+          "review_id": 20235,
+          "rating": 2,
+          "predicted_class_probability": 0.8337260441825509,
+          "review_excerpt": "I really wanted to love this sweater however it fell much shorter on my 5'10\" frame than it falls on the model, between my belly button and hip, and the sleeves ended just below my elbow and were much more voluminous than they appear in the product shot. i do have long monkey arms though, so on someone more petite it would probably fit more like th"
+        },
+        {
+          "error_category": "negative_as_neutral",
+          "review_id": 6340,
+          "rating": 2,
+          "predicted_class_probability": 0.7171825904602575,
+          "review_excerpt": "I love the color patterns and fabric.  it has full lining!  my biggest problem with the dress is the swing style - makes it more like a maternity dress and so unflattering?  a straight (shift) style would have been much better.  dress runs large, however the arm/shoulder area is tight."
+        }
+      ]
+    }
+  },
+  "interpretation": "Accuracy can be dominated by the majority positive class. Model selection uses training-only cross-validation macro F1, not test accuracy.",
+  "models": {
+    "Multinomial Naive Bayes": {
+      "accuracy": 0.7751270156836757,
+      "macro_precision": 0.6044929364902645,
+      "macro_recall": 0.34836914181707396,
+      "macro_f1": 0.3201152105092167,
+      "weighted_precision": 0.7135228166860684,
+      "weighted_recall": 0.7751270156836757,
+      "weighted_f1": 0.6826871591280443
+    },
+    "Logistic Regression": {
+      "accuracy": 0.8226198365363375,
+      "macro_precision": 0.6504301140917118,
+      "macro_recall": 0.529158771189397,
+      "macro_f1": 0.565509249989415,
+      "weighted_precision": 0.7876370157156628,
+      "weighted_recall": 0.8226198365363375,
+      "weighted_f1": 0.7943107613086748
+    }
+  }
+}

@@ -1,0 +1,451 @@
+{
+  "configuration": {
+    "max_features": 20000,
+    "min_df": 2,
+    "max_df": 0.95,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "sublinear_tf": true,
+    "stop_words": null,
+    "note": "No stop-word list is applied so negations such as 'not' can remain useful features."
+  },
+  "split": {
+    "train_documents": 18107,
+    "test_documents": 4527,
+    "test_size": 0.2,
+    "random_state": 42,
+    "stratified_by": "sentiment",
+    "fit_scope": "training partition only"
+  },
+  "representations": {
+    "light": {
+      "vocabulary_size": 20000,
+      "example_vocabulary_terms": [
+        "00",
+        "00 petite",
+        "00p",
+        "00p and",
+        "00p in",
+        "0p",
+        "0p and",
+        "0p fit",
+        "10",
+        "10 12",
+        "10 am",
+        "10 and",
+        "10 but",
+        "10 fit",
+        "10 in",
+        "10 it",
+        "10 or",
+        "10 so",
+        "10 the",
+        "10 to",
+        "10 was",
+        "10 which",
+        "10 with",
+        "100",
+        "100 cotton"
+      ],
+      "train": {
+        "n_documents": 18107,
+        "n_features": 20000,
+        "matrix_shape": [
+          18107,
+          20000
+        ],
+        "nonzero_elements": 1428921,
+        "sparsity": 0.9960542304081295
+      },
+      "test": {
+        "n_documents": 4527,
+        "n_features": 20000,
+        "matrix_shape": [
+          4527,
+          20000
+        ],
+        "nonzero_elements": 352054,
+        "sparsity": 0.9961116191738458
+      },
+      "all_rows": {
+        "n_documents": 22634,
+        "n_features": 20000,
+        "matrix_shape": [
+          22634,
+          20000
+        ],
+        "nonzero_elements": 1780975,
+        "sparsity": 0.996065708668375
+      },
+      "selected_test_reviews": [
+        {
+          "review_id": 10493,
+          "top_terms": [
+            {
+              "term": "more color",
+              "score": 0.21646339642107612
+            },
+            {
+              "term": "offered in",
+              "score": 0.21422281837268858
+            },
+            {
+              "term": "tee",
+              "score": 0.20961010922371948
+            },
+            {
+              "term": "more if",
+              "score": 0.2084767819345634
+            },
+            {
+              "term": "enough about",
+              "score": 0.19861457698164314
+            },
+            {
+              "term": "soft cotton",
+              "score": 0.19746992616844872
+            },
+            {
+              "term": "the tee",
+              "score": 0.1963739989332556
+            },
+            {
+              "term": "would get",
+              "score": 0.19240455676012302
+            },
+            {
+              "term": "get more",
+              "score": 0.19150094112296964
+            },
+            {
+              "term": "say enough",
+              "score": 0.18196366670591194
+            }
+          ]
+        },
+        {
+          "review_id": 4148,
+          "top_terms": [
+            {
+              "term": "pass for",
+              "score": 0.15957155411405227
+            },
+            {
+              "term": "the turtleneck",
+              "score": 0.15585112140417998
+            },
+            {
+              "term": "underarm",
+              "score": 0.15585112140417998
+            },
+            {
+              "term": "you were",
+              "score": 0.15275394032615935
+            },
+            {
+              "term": "issue was",
+              "score": 0.1513799792551219
+            },
+            {
+              "term": "too far",
+              "score": 0.15010085209987425
+            },
+            {
+              "term": "ll love",
+              "score": 0.14890430855606474
+            },
+            {
+              "term": "my issue",
+              "score": 0.14778032866697305
+            },
+            {
+              "term": "also great",
+              "score": 0.14672061223949562
+            },
+            {
+              "term": "for now",
+              "score": 0.14672061223949562
+            }
+          ]
+        },
+        {
+          "review_id": 6448,
+          "top_terms": [
+            {
+              "term": "very vibrant",
+              "score": 0.4184683677244227
+            },
+            {
+              "term": "nicely on",
+              "score": 0.3776773609421787
+            },
+            {
+              "term": "very nicely",
+              "score": 0.34979469912062033
+            },
+            {
+              "term": "lays",
+              "score": 0.3217983101408941
+            },
+            {
+              "term": "vibrant",
+              "score": 0.26653646340985215
+            },
+            {
+              "term": "the body",
+              "score": 0.2573995066631119
+            },
+            {
+              "term": "are very",
+              "score": 0.25621985292077265
+            },
+            {
+              "term": "colors are",
+              "score": 0.231161506023496
+            },
+            {
+              "term": "nicely",
+              "score": 0.22236293811630428
+            },
+            {
+              "term": "body",
+              "score": 0.2015162971663903
+            }
+          ]
+        }
+      ],
+      "vectorizer_path": "C:\\Users\\Ved\\Downloads\\customer-feedback-sentiment-analysis\\models\\tfidf_light.joblib"
+    },
+    "normalized": {
+      "vocabulary_size": 20000,
+      "example_vocabulary_terms": [
+        "aa",
+        "abdomen",
+        "ability",
+        "able",
+        "able button",
+        "able dress",
+        "able find",
+        "able fit",
+        "able get",
+        "able go",
+        "able keep",
+        "able order",
+        "able pull",
+        "able purchase",
+        "able see",
+        "able size",
+        "able snag",
+        "able try",
+        "able wear",
+        "able zip",
+        "absolute",
+        "absolute favorite",
+        "absolutely",
+        "absolutely adorable",
+        "absolutely adore"
+      ],
+      "train": {
+        "n_documents": 18107,
+        "n_features": 20000,
+        "matrix_shape": [
+          18107,
+          20000
+        ],
+        "nonzero_elements": 771222,
+        "sparsity": 0.9978703760976418
+      },
+      "test": {
+        "n_documents": 4527,
+        "n_features": 20000,
+        "matrix_shape": [
+          4527,
+          20000
+        ],
+        "nonzero_elements": 188379,
+        "sparsity": 0.9979193836978131
+      },
+      "all_rows": {
+        "n_documents": 22634,
+        "n_features": 20000,
+        "matrix_shape": [
+          22634,
+          20000
+        ],
+        "nonzero_elements": 959601,
+        "sparsity": 0.9978801780507202
+      },
+      "selected_test_reviews": [
+        {
+          "review_id": 10493,
+          "top_terms": [
+            {
+              "term": "tee perfect",
+              "score": 0.2893787306944372
+            },
+            {
+              "term": "perfect soft",
+              "score": 0.28442908605687917
+            },
+            {
+              "term": "offer color",
+              "score": 0.28014150884871986
+            },
+            {
+              "term": "cotton not",
+              "score": 0.26217273124130797
+            },
+            {
+              "term": "tee",
+              "score": 0.2563367657977578
+            },
+            {
+              "term": "soft cotton",
+              "score": 0.23878962458057248
+            },
+            {
+              "term": "say enough",
+              "score": 0.22689724345588283
+            },
+            {
+              "term": "would get",
+              "score": 0.22689724345588283
+            },
+            {
+              "term": "top perfect",
+              "score": 0.21766002161016546
+            },
+            {
+              "term": "effect",
+              "score": 0.2114258403739606
+            }
+          ]
+        },
+        {
+          "review_id": 4148,
+          "top_terms": [
+            {
+              "term": "armhole bit",
+              "score": 0.212372286544659
+            },
+            {
+              "term": "underarm area",
+              "score": 0.212372286544659
+            },
+            {
+              "term": "reconsider",
+              "score": 0.20559317765857188
+            },
+            {
+              "term": "come little",
+              "score": 0.19808894738090974
+            },
+            {
+              "term": "underarm",
+              "score": 0.19808894738090974
+            },
+            {
+              "term": "love overall",
+              "score": 0.18925945143415537
+            },
+            {
+              "term": "too far",
+              "score": 0.18925945143415537
+            },
+            {
+              "term": "fabric pattern",
+              "score": 0.1852098713060675
+            },
+            {
+              "term": "also great",
+              "score": 0.18285144605741843
+            },
+            {
+              "term": "pas",
+              "score": 0.1817552211564932
+            }
+          ]
+        },
+        {
+          "review_id": 6448,
+          "top_terms": [
+            {
+              "term": "lay very",
+              "score": 0.42153236747021444
+            },
+            {
+              "term": "nicely body",
+              "score": 0.4168065882260005
+            },
+            {
+              "term": "very vibrant",
+              "score": 0.41249228979290264
+            },
+            {
+              "term": "very nicely",
+              "score": 0.34479933855526923
+            },
+            {
+              "term": "color very",
+              "score": 0.2917536289756067
+            },
+            {
+              "term": "lay",
+              "score": 0.26395443760703274
+            },
+            {
+              "term": "vibrant",
+              "score": 0.2627301000147151
+            },
+            {
+              "term": "nicely",
+              "score": 0.21918740957040495
+            },
+            {
+              "term": "body",
+              "score": 0.19847273835745632
+            },
+            {
+              "term": "very",
+              "score": 0.18724110920968215
+            }
+          ]
+        }
+      ],
+      "vectorizer_path": "C:\\Users\\Ved\\Downloads\\customer-feedback-sentiment-analysis\\models\\tfidf_normalized.joblib"
+    }
+  },
+  "comparison": {
+    "light": {
+      "vocabulary_size": 20000,
+      "n_features": 20000,
+      "all_rows": {
+        "n_documents": 22634,
+        "n_features": 20000,
+        "matrix_shape": [
+          22634,
+          20000
+        ],
+        "nonzero_elements": 1780975,
+        "sparsity": 0.996065708668375
+      }
+    },
+    "normalized": {
+      "vocabulary_size": 20000,
+      "n_features": 20000,
+      "all_rows": {
+        "n_documents": 22634,
+        "n_features": 20000,
+        "matrix_shape": [
+          22634,
+          20000
+        ],
+        "nonzero_elements": 959601,
+        "sparsity": 0.9978801780507202
+      }
+    }
+  },
+  "interpretation": "Vocabulary size and sparsity describe representation, not classifier quality. Model performance must be evaluated separately in later phases."
+}

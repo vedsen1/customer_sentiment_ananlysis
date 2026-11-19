@@ -1,0 +1,120 @@
+{
+  "training_date_utc": "2026-11-18T20:44:57.913815+00:00",
+  "dataset_path": "C:\\Users\\Ved\\Downloads\\customer-feedback-sentiment-analysis\\data\\processed\\reviews_preprocessed.csv",
+  "training_samples": 18107,
+  "testing_samples": 4527,
+  "test_size": 0.2,
+  "random_state": 42,
+  "text_column": "text_normalized",
+  "target_column": "sentiment",
+  "labels": [
+    "negative",
+    "neutral",
+    "positive"
+  ],
+  "label_distribution": {
+    "positive": 17442,
+    "neutral": 2823,
+    "negative": 2369
+  },
+  "tfidf_configuration": {
+    "max_features": 20000,
+    "min_df": 2,
+    "max_df": 0.95,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "sublinear_tf": true,
+    "stop_words": null
+  },
+  "models": {
+    "Multinomial Naive Bayes": {
+      "model_name": "Multinomial Naive Bayes",
+      "artifact_path": "C:\\Users\\Ved\\Downloads\\customer-feedback-sentiment-analysis\\models\\naive_bayes_pipeline.joblib",
+      "training_samples": 18107,
+      "testing_samples": 4527,
+      "classifier_configuration": {
+        "alpha": 1.0
+      },
+      "test_classification_report": {
+        "negative": {
+          "precision": 0.7037037037037037,
+          "recall": 0.04008438818565401,
+          "f1-score": 0.07584830339321358,
+          "support": 474.0
+        },
+        "neutral": {
+          "precision": 0.3333333333333333,
+          "recall": 0.005309734513274336,
+          "f1-score": 0.010452961672473868,
+          "support": 565.0
+        },
+        "positive": {
+          "precision": 0.7764417724337564,
+          "recall": 0.9997133027522935,
+          "f1-score": 0.8740443664619627,
+          "support": 3488.0
+        },
+        "accuracy": 0.7751270156836757,
+        "macro avg": {
+          "precision": 0.6044929364902645,
+          "recall": 0.34836914181707396,
+          "f1-score": 0.3201152105092167,
+          "support": 4527.0
+        },
+        "weighted avg": {
+          "precision": 0.7135228166860684,
+          "recall": 0.7751270156836757,
+          "f1-score": 0.6826871591280443,
+          "support": 4527.0
+        }
+      },
+      "convergence_warnings": []
+    },
+    "Logistic Regression": {
+      "model_name": "Logistic Regression",
+      "artifact_path": "C:\\Users\\Ved\\Downloads\\customer-feedback-sentiment-analysis\\models\\logistic_regression_pipeline.joblib",
+      "training_samples": 18107,
+      "testing_samples": 4527,
+      "classifier_configuration": {
+        "max_iter": 1000,
+        "random_state": 42
+      },
+      "test_classification_report": {
+        "negative": {
+          "precision": 0.6395759717314488,
+          "recall": 0.3818565400843882,
+          "f1-score": 0.47820343461030385,
+          "support": 474.0
+        },
+        "neutral": {
+          "precision": 0.44912280701754387,
+          "recall": 0.22654867256637168,
+          "f1-score": 0.30117647058823527,
+          "support": 565.0
+        },
+        "positive": {
+          "precision": 0.862591563526143,
+          "recall": 0.9790711009174312,
+          "f1-score": 0.9171478447697059,
+          "support": 3488.0
+        },
+        "accuracy": 0.8226198365363375,
+        "macro avg": {
+          "precision": 0.6504301140917118,
+          "recall": 0.529158771189397,
+          "f1-score": 0.565509249989415,
+          "support": 4527.0
+        },
+        "weighted avg": {
+          "precision": 0.7876370157156628,
+          "recall": 0.8226198365363375,
+          "f1-score": 0.7943107613086748,
+          "support": 4527.0
+        }
+      },
+      "convergence_warnings": []
+    }
+  }
+}

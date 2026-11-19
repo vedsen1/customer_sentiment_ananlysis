@@ -111,12 +111,14 @@ def setup_pos_tagger() -> bool:
     """Install a compatible English POS tagger, preferring the current resource."""
     import nltk
 
-    try:
-        nltk.pos_tag(["dresses", "run"])
-        print("  [OK]       POS tagger           averaged_perceptron_tagger_eng already present")
-        return True
-    except LookupError:
-        pass
+    for resource_id in POS_TAGGER_RESOURCES:
+        try:
+            nltk.data.find(f"taggers/{resource_id}/")
+            nltk.pos_tag(["dresses", "run"])
+            print(f"  [OK]       POS tagger           {resource_id} already present")
+            return True
+        except LookupError:
+            continue
 
     for resource_id in POS_TAGGER_RESOURCES:
         print(f"  [INFO]     trying POS tagger     {resource_id}")

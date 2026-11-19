@@ -1,0 +1,87 @@
+{
+  "models": {
+    "Multinomial Naive Bayes": {
+      "confidence_definition": "probability assigned to the predicted class",
+      "high_threshold": 0.8,
+      "low_threshold": 0.55,
+      "probabilities_are_calibrated": false,
+      "all_predictions": {
+        "count": 4527,
+        "mean_confidence": 0.903831980102694,
+        "median_confidence": 0.9541967978527236,
+        "high_confidence_count": 3857,
+        "low_confidence_count": 113
+      },
+      "correct_predictions": {
+        "count": 3509,
+        "mean_confidence": 0.9451242942264746,
+        "median_confidence": 0.9665372195667893,
+        "high_confidence_count": 3379,
+        "low_confidence_count": 24
+      },
+      "incorrect_predictions": {
+        "count": 1018,
+        "mean_confidence": 0.7614992391789754,
+        "median_confidence": 0.784468226880696,
+        "high_confidence_count": 478,
+        "low_confidence_count": 89
+      },
+      "incorrect_neutral_reviews": {
+        "count": 562,
+        "mean_confidence": 0.7943071596483824,
+        "median_confidence": 0.8214963447723895,
+        "high_confidence_count": 317,
+        "low_confidence_count": 27
+      },
+      "note": "Predicted probabilities express model scores and are not guaranteed to be calibrated probabilities."
+    },
+    "Logistic Regression": {
+      "confidence_definition": "probability assigned to the predicted class",
+      "high_threshold": 0.8,
+      "low_threshold": 0.55,
+      "probabilities_are_calibrated": false,
+      "all_predictions": {
+        "count": 4527,
+        "mean_confidence": 0.8141983934790071,
+        "median_confidence": 0.9026165841658643,
+        "high_confidence_count": 2976,
+        "low_confidence_count": 692
+      },
+      "correct_predictions": {
+        "count": 3724,
+        "mean_confidence": 0.8632755856291229,
+        "median_confidence": 0.930225728950776,
+        "high_confidence_count": 2871,
+        "low_confidence_count": 294
+      },
+      "incorrect_predictions": {
+        "count": 803,
+        "mean_confidence": 0.5865975671190683,
+        "median_confidence": 0.5529660394836885,
+        "high_confidence_count": 105,
+        "low_confidence_count": 398
+      },
+      "incorrect_neutral_reviews": {
+        "count": 437,
+        "mean_confidence": 0.622593609272701,
+        "median_confidence": 0.6110577829313053,
+        "high_confidence_count": 78,
+        "low_confidence_count": 182
+      },
+      "note": "Predicted probabilities express model scores and are not guaranteed to be calibrated probabilities."
+    }
+  },
+  "interpretation": "Confidence is the probability assigned to the predicted class. These probabilities are not guaranteed to be calibrated.",
+  "neutral_error_observations": {
+    "Multinomial Naive Bayes": {
+      "incorrect_neutral_count": 562,
+      "mean_confidence": 0.7943071596483824,
+      "high_confidence_count": 317
+    },
+    "Logistic Regression": {
+      "incorrect_neutral_count": 437,
+      "mean_confidence": 0.622593609272701,
+      "high_confidence_count": 78
+    }
+  }
+}

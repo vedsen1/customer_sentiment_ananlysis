@@ -25,6 +25,25 @@ from feedback_sentiment.config import (
     CLEANING_REPORT_PATH,
     EDA_SUMMARY_PATH,
     LABEL_NOISE_EXAMPLES_PATH,
+    LIGHT_TEXT_COLUMN,
+    NORMALIZED_TEXT_COLUMN,
+    PREPROCESSED_DATASET_PATH,
+    PREPROCESSING_REPORT_PATH,
+    VADER_THRESHOLD,
+    TEXTBLOB_THRESHOLD,
+    THRESHOLD_GRID,
+    LEXICON_RESULTS_PATH,
+    LEXICON_METRICS_PATH,
+    LEXICON_EXAMPLES_PATH,
+    TFIDF_REPORT_PATH,
+    TFIDF_COMPARISON_FIGURE_PATH,
+    TFIDF_LIGHT_VECTORIZER_PATH,
+    TFIDF_NORMALIZED_VECTORIZER_PATH,
+    TFIDF_MAX_FEATURES,
+    TFIDF_MIN_DF,
+    TFIDF_MAX_DF,
+    TFIDF_NGRAM_RANGE,
+    TFIDF_SUBLINEAR_TF,
     RATING_TO_SENTIMENT,
     SENTIMENT_LABELS,
     RANDOM_STATE,
@@ -115,8 +134,40 @@ def test_random_state_is_an_int():
         CLEANING_REPORT_PATH,
         EDA_SUMMARY_PATH,
         LABEL_NOISE_EXAMPLES_PATH,
+        PREPROCESSED_DATASET_PATH,
+        PREPROCESSING_REPORT_PATH,
+        LEXICON_RESULTS_PATH,
+        LEXICON_METRICS_PATH,
+        LEXICON_EXAMPLES_PATH,
+        TFIDF_REPORT_PATH,
+        TFIDF_COMPARISON_FIGURE_PATH,
+        TFIDF_LIGHT_VECTORIZER_PATH,
+        TFIDF_NORMALIZED_VECTORIZER_PATH,
     ],
 )
 def test_output_path_constants_are_under_project_root(path_constant: Path):
     """Every generated data and report file must stay inside the project."""
     assert path_constant.is_relative_to(PROJECT_ROOT)
+
+
+def test_preprocessed_text_column_names_are_stable():
+    """Saved Phase 3 text views use the documented column names."""
+    assert LIGHT_TEXT_COLUMN == "text_light"
+    assert NORMALIZED_TEXT_COLUMN == "text_normalized"
+
+
+def test_lexicon_thresholds_are_positive_and_grid_is_sorted():
+    """Documented lexicon thresholds remain positive and ordered."""
+    assert VADER_THRESHOLD > 0
+    assert TEXTBLOB_THRESHOLD > 0
+    assert THRESHOLD_GRID == sorted(THRESHOLD_GRID)
+    assert all(value > 0 for value in THRESHOLD_GRID)
+
+
+def test_tfidf_configuration_is_sensible():
+    """TF-IDF defaults constrain vocabulary and include phrase features."""
+    assert TFIDF_MAX_FEATURES > 0
+    assert TFIDF_MIN_DF >= 1
+    assert 0 < TFIDF_MAX_DF <= 1
+    assert TFIDF_NGRAM_RANGE == (1, 2)
+    assert TFIDF_SUBLINEAR_TF is True
