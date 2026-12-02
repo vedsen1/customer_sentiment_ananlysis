@@ -1,0 +1,155 @@
+{
+  "cv_design": {
+    "n_splits": 5,
+    "n_repeats": 3,
+    "total_folds": 15,
+    "random_state": 42,
+    "text_column": "text_normalized",
+    "target_column": "sentiment"
+  },
+  "configurations": [
+    {
+      "name": "orig_lr_baseline",
+      "varied_factor": "baseline_unweighted",
+      "class_weight": null,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "max_df": 0.95,
+      "max_features": 20000,
+      "sublinear_tf": true
+    },
+    {
+      "name": "balanced_lr_baseline",
+      "varied_factor": "baseline_balanced",
+      "class_weight": "balanced",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "max_df": 0.95,
+      "max_features": 20000,
+      "sublinear_tf": true
+    },
+    {
+      "name": "ngram_1_1",
+      "varied_factor": "ngram_range",
+      "class_weight": "balanced",
+      "ngram_range": [
+        1,
+        1
+      ],
+      "min_df": 2,
+      "max_df": 0.95,
+      "max_features": 20000,
+      "sublinear_tf": true
+    },
+    {
+      "name": "min_df_1",
+      "varied_factor": "min_df",
+      "class_weight": "balanced",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 1,
+      "max_df": 0.95,
+      "max_features": 20000,
+      "sublinear_tf": true
+    },
+    {
+      "name": "min_df_3",
+      "varied_factor": "min_df",
+      "class_weight": "balanced",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 3,
+      "max_df": 0.95,
+      "max_features": 20000,
+      "sublinear_tf": true
+    },
+    {
+      "name": "min_df_5",
+      "varied_factor": "min_df",
+      "class_weight": "balanced",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 5,
+      "max_df": 0.95,
+      "max_features": 20000,
+      "sublinear_tf": true
+    },
+    {
+      "name": "max_df_090",
+      "varied_factor": "max_df",
+      "class_weight": "balanced",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "max_df": 0.9,
+      "max_features": 20000,
+      "sublinear_tf": true
+    },
+    {
+      "name": "max_df_100",
+      "varied_factor": "max_df",
+      "class_weight": "balanced",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "max_df": 1.0,
+      "max_features": 20000,
+      "sublinear_tf": true
+    },
+    {
+      "name": "sublinear_tf_false",
+      "varied_factor": "sublinear_tf",
+      "class_weight": "balanced",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "max_df": 0.95,
+      "max_features": 20000,
+      "sublinear_tf": false
+    },
+    {
+      "name": "max_features_10000",
+      "varied_factor": "max_features",
+      "class_weight": "balanced",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "max_df": 0.95,
+      "max_features": 10000,
+      "sublinear_tf": true
+    },
+    {
+      "name": "max_features_30000",
+      "varied_factor": "max_features",
+      "class_weight": "balanced",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "max_df": 0.95,
+      "max_features": 30000,
+      "sublinear_tf": true
+    }
+  ]
+}

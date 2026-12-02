@@ -76,9 +76,9 @@ LABEL_NOISE_EXAMPLES_PATH = REPORTS_METRICS_DIR / "label_noise_examples.csv"
 
 # Reuse the same class colors in every EDA visualization.
 SENTIMENT_COLORS = {
-    "negative": "#d62728",
-    "neutral": "#7f7f7f",
-    "positive": "#2ca02c",
+    "negative": "#f87171",
+    "neutral": "#fbbf24",
+    "positive": "#4ade80",
 }
 
 # Separate source text for lexicon analysis from normalized text for ML features.
@@ -148,3 +148,26 @@ CONFIDENCE_FIGURE_PATH = REPORTS_FIGURES_DIR / "model_confidence_analysis.png"
 CROSS_VALIDATION_FOLDS = 5
 HIGH_CONFIDENCE_THRESHOLD = 0.8
 LOW_CONFIDENCE_THRESHOLD = 0.55
+
+# -- Phase 8: Controlled model-improvement experiments -------------------------
+# Decision criteria for Experiment 1 (class_weight="balanced") declared BEFORE
+# seeing any experiment results.
+# Criterion 1: mean macro-F1 gain (balanced minus baseline) >= MIN_MACRO_F1_GAIN.
+# Criterion 2: balanced beats baseline on >= MIN_FOLD_WINS of 15 folds on macro-F1.
+# Criterion 3: mean positive-class F1 drop (baseline minus balanced) <= MAX_POSITIVE_F1_DROP.
+REPORTS_DIR = PROJECT_ROOT / "reports"
+EXPERIMENT_DIR = REPORTS_DIR / "experiments" / "exp01_class_weight"
+CV_N_SPLITS = 5
+CV_N_REPEATS = 3
+MIN_MACRO_F1_GAIN = 0.01
+MIN_FOLD_WINS = 12
+MAX_POSITIVE_F1_DROP = 0.03
+
+# -- Phase 8, Experiment 2: TF-IDF parameter exploration ----------------------
+EXP02_DIR = REPORTS_DIR / "experiments" / "exp02_tfidf"
+EXP02_NGRAM_RANGES = [(1, 1), (1, 2)]
+EXP02_MIN_DF_VALUES = [1, 2, 3, 5]
+EXP02_MAX_DF_VALUES = [0.90, 0.95, 1.0]
+EXP02_SUBLINEAR_TF_VALUES = [True, False]
+EXP02_MAX_FEATURES_VALUES = [10_000, 20_000, 30_000]
+

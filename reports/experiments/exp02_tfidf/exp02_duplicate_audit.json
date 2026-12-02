@@ -1,0 +1,45 @@
+{
+  "split_parameters": {
+    "text_column": "text_normalized",
+    "target_column": "sentiment",
+    "test_size": 0.2,
+    "random_state": 42
+  },
+  "train_rows": 18107,
+  "test_rows": 4527,
+  "cross_split_overlapping_normalized_texts": 1,
+  "train_rows_in_overlap": 1,
+  "test_rows_in_overlap": 1,
+  "test_overlap_share_pct": 0.02208968411751712,
+  "within_train_duplicate_normalized_extra_rows": 2,
+  "within_train_duplicate_normalized_groups": 2,
+  "within_test_duplicate_normalized_extra_rows": 0,
+  "overlapping_train_records": [
+    {
+      "review_id": 6290,
+      "Clothing ID": 903,
+      "Age": 35,
+      "Title": "Pretty shirt, not the right body type",
+      "Rating": 3,
+      "sentiment": "neutral",
+      "Department Name": "Tops",
+      "Class Name": "Fine gauge",
+      "Review Text": "This shirt is beautiful, however i thought that it was made of a softer, lighter material. it is, instead, made of a thick, heavy material that was unflattering for my shape. ( short torso ann's large bust) it made me look boxy and chunky in the middle. sadly, i'll be returning it.",
+      "text_normalized": "shirt beautiful however think make soft light material instead make thick heavy material unflattering shape short torso ann large bust make look boxy chunky middle sadly return"
+    }
+  ],
+  "overlapping_test_records": [
+    {
+      "review_id": 22071,
+      "Clothing ID": 895,
+      "Age": 35,
+      "Title": "Nice shirt, wrong body type",
+      "Rating": 3,
+      "sentiment": "neutral",
+      "Department Name": "Tops",
+      "Class Name": "Fine gauge",
+      "Review Text": "This shirt is beautiful, however i thought that it was made of a softer, lighter material. it is, instead, made of a thick, heavy material that was unflattering for my shape. ( short torso ann's large bust) it made me look boxy and chunky in the middle. sadly, i'll be returning",
+      "text_normalized": "shirt beautiful however think make soft light material instead make thick heavy material unflattering shape short torso ann large bust make look boxy chunky middle sadly return"
+    }
+  ]
+}

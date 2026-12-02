@@ -1,0 +1,184 @@
+{
+  "versions": {
+    "python": "3.10.11",
+    "scikit_learn": "1.7.2",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3"
+  },
+  "split": {
+    "split_function": "feedback_sentiment.models.prepare_model_split",
+    "parameters": {
+      "text_column": "text_normalized",
+      "target_column": "sentiment",
+      "test_size": 0.2,
+      "random_state": 42,
+      "stratify": true
+    },
+    "full_dataset_rows": 22634,
+    "filtered_non_empty_rows": 22634,
+    "train_rows": 18107,
+    "test_rows": 4527,
+    "full_class_counts": {
+      "negative": 2369,
+      "neutral": 2823,
+      "positive": 17442
+    },
+    "full_class_percentages": {
+      "negative": 10.466554740655651,
+      "neutral": 12.472386674913846,
+      "positive": 77.0610585844305
+    },
+    "filtered_class_counts": {
+      "negative": 2369,
+      "neutral": 2823,
+      "positive": 17442
+    },
+    "filtered_class_percentages": {
+      "negative": 10.466554740655651,
+      "neutral": 12.472386674913846,
+      "positive": 77.0610585844305
+    },
+    "train_class_counts": {
+      "negative": 1895,
+      "neutral": 2258,
+      "positive": 13954
+    },
+    "train_class_percentages": {
+      "negative": 10.4655658032805,
+      "neutral": 12.470315347655603,
+      "positive": 77.0641188490639
+    },
+    "test_class_counts": {
+      "negative": 474,
+      "neutral": 565,
+      "positive": 3488
+    },
+    "stratification_max_diff_pp": {
+      "train_vs_filtered_full": 0.0030602646334045858,
+      "test_vs_filtered_full": 0.012240382530777083,
+      "within_1_percentage_point": true
+    },
+    "train_test_review_id_disjoint": true,
+    "train_test_review_id_overlap_count": 0,
+    "test_reviews_with_normalized_text_in_train_count": 1
+  },
+  "text_input": {
+    "model_text_column": "text_normalized",
+    "text_column_kind": "normalized",
+    "empty_normalized_handling": "prepare_model_split drops rows where text_normalized is not a non-empty string before calling train_test_split",
+    "empty_normalized_in_full_dataset": 0,
+    "empty_normalized_in_train_set": 0
+  },
+  "tfidf": {
+    "from_logistic_regression_pipeline": {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "max_df": 0.95,
+      "max_features": 20000,
+      "sublinear_tf": true,
+      "lowercase": true,
+      "stop_words": null,
+      "token_pattern": "(?u)\\b\\w\\w+\\b",
+      "norm": "l2",
+      "use_idf": true,
+      "smooth_idf": true,
+      "vocabulary_size": 20000
+    },
+    "from_saved_tfidf_normalized_artifact": {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "max_df": 0.95,
+      "max_features": 20000,
+      "sublinear_tf": true,
+      "lowercase": true,
+      "stop_words": null,
+      "token_pattern": "(?u)\\b\\w\\w+\\b",
+      "norm": "l2",
+      "use_idf": true,
+      "smooth_idf": true,
+      "vocabulary_size": 20000
+    }
+  },
+  "models": {
+    "logistic_regression_is_pipeline": true,
+    "logistic_regression_step_names": [
+      "tfidf",
+      "classifier"
+    ],
+    "logistic_regression_params": {
+      "C": 1.0,
+      "class_weight": null,
+      "penalty": "l2",
+      "solver": "lbfgs",
+      "max_iter": 1000,
+      "random_state": 42,
+      "n_iter_": [
+        52
+      ],
+      "classes_": [
+        "negative",
+        "neutral",
+        "positive"
+      ]
+    },
+    "logistic_regression_metadata_convergence_warnings": [],
+    "naive_bayes_is_pipeline": true,
+    "naive_bayes_step_names": [
+      "tfidf",
+      "classifier"
+    ],
+    "naive_bayes_alpha": 1.0
+  },
+  "saved_artifacts": [
+    {
+      "name": "logistic_regression_pipeline.joblib",
+      "path": "C:\\Users\\Ved\\Downloads\\customer-feedback-sentiment-analysis\\models\\logistic_regression_pipeline.joblib",
+      "size_bytes": 1283332,
+      "modified_utc": "2026-11-18T20:45:02.534190+00:00",
+      "object_type": "sklearn.pipeline.Pipeline",
+      "load_warnings": [],
+      "is_pipeline": true,
+      "step_names": [
+        "tfidf",
+        "classifier"
+      ]
+    },
+    {
+      "name": "naive_bayes_pipeline.joblib",
+      "path": "C:\\Users\\Ved\\Downloads\\customer-feedback-sentiment-analysis\\models\\naive_bayes_pipeline.joblib",
+      "size_bytes": 1763257,
+      "modified_utc": "2026-11-18T20:44:59.803053+00:00",
+      "object_type": "sklearn.pipeline.Pipeline",
+      "load_warnings": [],
+      "is_pipeline": true,
+      "step_names": [
+        "tfidf",
+        "classifier"
+      ]
+    },
+    {
+      "name": "tfidf_light.joblib",
+      "path": "C:\\Users\\Ved\\Downloads\\customer-feedback-sentiment-analysis\\models\\tfidf_light.joblib",
+      "size_bytes": 781141,
+      "modified_utc": "2026-11-18T20:34:57.612732+00:00",
+      "object_type": "sklearn.feature_extraction.text.TfidfVectorizer",
+      "load_warnings": [],
+      "is_pipeline": false
+    },
+    {
+      "name": "tfidf_normalized.joblib",
+      "path": "C:\\Users\\Ved\\Downloads\\customer-feedback-sentiment-analysis\\models\\tfidf_normalized.joblib",
+      "size_bytes": 802490,
+      "modified_utc": "2026-11-18T20:34:59.507393+00:00",
+      "object_type": "sklearn.feature_extraction.text.TfidfVectorizer",
+      "load_warnings": [],
+      "is_pipeline": false
+    }
+  ]
+}

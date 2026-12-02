@@ -25,13 +25,35 @@ st.markdown(
     <style>
     .block-container {padding-top: 2rem; padding-bottom: 3rem;}
     [data-testid="stMetric"] {
-        background: #f5f8fc;
-        border: 1px solid #e4eaf2;
+        background: #262b33;
+        border: 1px solid #3a414b;
         border-radius: 0.8rem;
         padding: 1rem 1.1rem;
+        container-type: inline-size;
     }
-    [data-testid="stMetricLabel"] {color: #526174;}
-    div[data-testid="stSidebar"] {border-right: 1px solid #e8edf3;}
+    [data-testid="stMetricLabel"] {color: #cbd5e1;}
+    [data-testid="stMetricValue"] {
+        color: #f8fafc;
+        font-size: clamp(0.95rem, 12cqw, 1.75rem);
+        line-height: 1.2;
+        min-width: 0;
+        max-width: 100%;
+    }
+    [data-testid="stMetricValue"] [data-testid="stMarkdownContainer"],
+    [data-testid="stMetricValue"] p {
+        min-width: 0;
+        max-width: 100%;
+        overflow-wrap: anywhere;
+        word-break: break-word;
+        white-space: normal;
+    }
+    .prediction-result {
+        background: #262b33;
+        border-radius: 0.5rem;
+        color: #cbd5e1;
+        padding: 0.75rem 1rem;
+    }
+    div[data-testid="stSidebar"] {border-right: 1px solid #3a414b;}
     </style>
     """,
     unsafe_allow_html=True,

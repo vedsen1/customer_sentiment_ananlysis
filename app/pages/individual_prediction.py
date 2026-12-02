@@ -53,10 +53,10 @@ if submitted:
                 st.metric("Predicted sentiment", sentiment.title())
                 st.markdown(
                     (
-                        f"<div style='border-left: 6px solid "
-                        f"{sentiment_color(sentiment)}; padding: 0.75rem 1rem; "
-                        "background: #f5f8fc; border-radius: 0.5rem;'>"
-                        f"<strong>{sentiment.title()}</strong> sentiment predicted "
+                        f"<div class='prediction-result' style='border-left: 6px solid "
+                        f"{sentiment_color(sentiment)};'>"
+                        f"<strong style='color: {sentiment_color(sentiment)};'>"
+                        f"{sentiment.title()}</strong> sentiment predicted "
                         f"by {model_name}.</div>"
                     ),
                     unsafe_allow_html=True,

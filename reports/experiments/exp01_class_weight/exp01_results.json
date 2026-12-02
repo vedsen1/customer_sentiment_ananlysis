@@ -1,0 +1,764 @@
+{
+  "experiment": "exp01_class_weight",
+  "question": "Does class_weight='balanced' improve Logistic Regression when all else is identical?",
+  "cv_design": {
+    "n_splits": 5,
+    "n_repeats": 3,
+    "total_folds": 15,
+    "random_state": 42,
+    "training_samples": 18107,
+    "held_out_test_samples_verified_untouched": 4527
+  },
+  "class_weights_balanced": {
+    "negative": 3.1850483729111696,
+    "neutral": 2.673014467080012,
+    "positive": 0.4325402513018967
+  },
+  "reproduction_check_train_only": {
+    "agreement_count": 18107,
+    "total_train_samples": 18107,
+    "agreement_pct": 100.0,
+    "passed_99pct_threshold": true
+  },
+  "configuration_summaries": {
+    "baseline": {
+      "accuracy": {
+        "mean": 0.8221499756034866,
+        "std": 0.003494161110429486
+      },
+      "macro_f1": {
+        "mean": 0.5647259631586169,
+        "std": 0.011457098986876836
+      },
+      "weighted_f1": {
+        "mean": 0.792964848056431,
+        "std": 0.004914187526563733
+      },
+      "fit_time_seconds": {
+        "mean": 1.403236426666687,
+        "std": 0.09555695160156231
+      },
+      "negative_precision": {
+        "mean": 0.6495225928100392,
+        "std": 0.02557177143537968
+      },
+      "negative_recall": {
+        "mean": 0.3817062445030783,
+        "std": 0.025143543850312602
+      },
+      "negative_f1": {
+        "mean": 0.48047096208312345,
+        "std": 0.023830981511180363
+      },
+      "neutral_precision": {
+        "mean": 0.4563605714152533,
+        "std": 0.025682290115837413
+      },
+      "neutral_recall": {
+        "mean": 0.22173341443792555,
+        "std": 0.015009176567633599
+      },
+      "neutral_f1": {
+        "mean": 0.2982508725841587,
+        "std": 0.017463815020307208
+      },
+      "positive_precision": {
+        "mean": 0.8595766193851466,
+        "std": 0.0038261740487369137
+      },
+      "positive_recall": {
+        "mean": 0.979121814571243,
+        "std": 0.0023598636081842536
+      },
+      "positive_f1": {
+        "mean": 0.9154560548085683,
+        "std": 0.0020668294585018407
+      }
+    },
+    "balanced": {
+      "accuracy": {
+        "mean": 0.7995799905992471,
+        "std": 0.009015840610618643
+      },
+      "macro_f1": {
+        "mean": 0.6257474508150863,
+        "std": 0.014458069282074257
+      },
+      "weighted_f1": {
+        "mean": 0.8125393732419608,
+        "std": 0.007879771502654806
+      },
+      "fit_time_seconds": {
+        "mean": 1.58735338666667,
+        "std": 0.18986681424885338
+      },
+      "negative_precision": {
+        "mean": 0.5076237990739051,
+        "std": 0.021231140171540912
+      },
+      "negative_recall": {
+        "mean": 0.5848724714160071,
+        "std": 0.02717745190852054
+      },
+      "negative_f1": {
+        "mean": 0.5431984476275963,
+        "std": 0.01971318403158632
+      },
+      "neutral_precision": {
+        "mean": 0.36986943693047986,
+        "std": 0.022146418023573138
+      },
+      "neutral_recall": {
+        "mean": 0.4905539312834801,
+        "std": 0.0285489963806255
+      },
+      "neutral_f1": {
+        "mean": 0.4216792059848928,
+        "std": 0.02425025698125056
+      },
+      "positive_precision": {
+        "mean": 0.9486877678589104,
+        "std": 0.004732731471165197
+      },
+      "positive_recall": {
+        "mean": 0.8787442654684133,
+        "std": 0.007176209460181378
+      },
+      "positive_f1": {
+        "mean": 0.9123646988327695,
+        "std": 0.005127521699040053
+      }
+    },
+    "dummy_most_frequent": {
+      "accuracy": {
+        "mean": 0.7706411964930628,
+        "std": 0.00012101539224118989
+      },
+      "macro_f1": {
+        "mean": 0.29015522499599805,
+        "std": 2.5732388560640894e-05
+      },
+      "weighted_f1": {
+        "mean": 0.6708167179981316,
+        "std": 0.00016483361884345074
+      },
+      "fit_time_seconds": {
+        "mean": 0.0029100666666484662,
+        "std": 0.00012834574211861946
+      },
+      "negative_precision": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "negative_recall": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "negative_f1": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "neutral_precision": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "neutral_recall": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "neutral_f1": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "positive_precision": {
+        "mean": 0.7706411964930628,
+        "std": 0.00012101539224118989
+      },
+      "positive_recall": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "positive_f1": {
+        "mean": 0.8704656749879942,
+        "std": 7.719716568189508e-05
+      }
+    }
+  },
+  "paired_summary": {
+    "a_name": "baseline",
+    "b_name": "balanced",
+    "n_folds": 15,
+    "p_value_computed": false,
+    "p_value_note": "Repeated CV folds overlap and are not independent; no p-value is computed.",
+    "metrics": {
+      "accuracy": {
+        "baseline": {
+          "mean": 0.8221499756034866,
+          "std": 0.003494161110429486
+        },
+        "balanced": {
+          "mean": 0.7995799905992471,
+          "std": 0.009015840610618643
+        },
+        "paired_diff_b_minus_a": {
+          "mean": -0.022569985004239086,
+          "std": 0.007644096071546505,
+          "min": -0.03893951946975982,
+          "max": -0.012147984538928847,
+          "wins": 0,
+          "ties": 0,
+          "losses": 15,
+          "n_folds": 15
+        }
+      },
+      "macro_f1": {
+        "baseline": {
+          "mean": 0.5647259631586169,
+          "std": 0.011457098986876836
+        },
+        "balanced": {
+          "mean": 0.6257474508150863,
+          "std": 0.014458069282074257
+        },
+        "paired_diff_b_minus_a": {
+          "mean": 0.06102148765646941,
+          "std": 0.012479625579103861,
+          "min": 0.030622162848353174,
+          "max": 0.07773996337614852,
+          "wins": 15,
+          "ties": 0,
+          "losses": 0,
+          "n_folds": 15
+        }
+      },
+      "weighted_f1": {
+        "baseline": {
+          "mean": 0.792964848056431,
+          "std": 0.004914187526563733
+        },
+        "balanced": {
+          "mean": 0.8125393732419608,
+          "std": 0.007879771502654806
+        },
+        "paired_diff_b_minus_a": {
+          "mean": 0.01957452518552972,
+          "std": 0.007596648646163945,
+          "min": 0.001506544886785588,
+          "max": 0.0317734052073364,
+          "wins": 15,
+          "ties": 0,
+          "losses": 0,
+          "n_folds": 15
+        }
+      },
+      "fit_time_seconds": {
+        "baseline": {
+          "mean": 1.403236426666687,
+          "std": 0.09555695160156231
+        },
+        "balanced": {
+          "mean": 1.58735338666667,
+          "std": 0.18986681424885338
+        },
+        "paired_diff_b_minus_a": {
+          "mean": 0.184116959999983,
+          "std": 0.2107676824959911,
+          "min": -0.11356419999992795,
+          "max": 0.45253040000011424,
+          "wins": 12,
+          "ties": 0,
+          "losses": 3,
+          "n_folds": 15
+        }
+      },
+      "negative_precision": {
+        "baseline": {
+          "mean": 0.6495225928100392,
+          "std": 0.02557177143537968
+        },
+        "balanced": {
+          "mean": 0.5076237990739051,
+          "std": 0.021231140171540912
+        },
+        "paired_diff_b_minus_a": {
+          "mean": -0.1418987937361341,
+          "std": 0.01747727091851535,
+          "min": -0.16248642368215,
+          "max": -0.10398157980507394,
+          "wins": 0,
+          "ties": 0,
+          "losses": 15,
+          "n_folds": 15
+        }
+      },
+      "negative_recall": {
+        "baseline": {
+          "mean": 0.3817062445030783,
+          "std": 0.025143543850312602
+        },
+        "balanced": {
+          "mean": 0.5848724714160071,
+          "std": 0.02717745190852054
+        },
+        "paired_diff_b_minus_a": {
+          "mean": 0.20316622691292877,
+          "std": 0.01971969296574192,
+          "min": 0.1741424802110818,
+          "max": 0.24802110817941958,
+          "wins": 15,
+          "ties": 0,
+          "losses": 0,
+          "n_folds": 15
+        }
+      },
+      "negative_f1": {
+        "baseline": {
+          "mean": 0.48047096208312345,
+          "std": 0.023830981511180363
+        },
+        "balanced": {
+          "mean": 0.5431984476275963,
+          "std": 0.01971318403158632
+        },
+        "paired_diff_b_minus_a": {
+          "mean": 0.06272748554447287,
+          "std": 0.015089216912904624,
+          "min": 0.02549258884457406,
+          "max": 0.0803245899765701,
+          "wins": 15,
+          "ties": 0,
+          "losses": 0,
+          "n_folds": 15
+        }
+      },
+      "neutral_precision": {
+        "baseline": {
+          "mean": 0.4563605714152533,
+          "std": 0.025682290115837413
+        },
+        "balanced": {
+          "mean": 0.36986943693047986,
+          "std": 0.022146418023573138
+        },
+        "paired_diff_b_minus_a": {
+          "mean": -0.0864911344847736,
+          "std": 0.023286827496747858,
+          "min": -0.12670360940542158,
+          "max": -0.029989212513484353,
+          "wins": 0,
+          "ties": 0,
+          "losses": 15,
+          "n_folds": 15
+        }
+      },
+      "neutral_recall": {
+        "baseline": {
+          "mean": 0.22173341443792555,
+          "std": 0.015009176567633599
+        },
+        "balanced": {
+          "mean": 0.4905539312834801,
+          "std": 0.0285489963806255
+        },
+        "paired_diff_b_minus_a": {
+          "mean": 0.26882051684555464,
+          "std": 0.02919591111334746,
+          "min": 0.21902654867256635,
+          "max": 0.31042128603104213,
+          "wins": 15,
+          "ties": 0,
+          "losses": 0,
+          "n_folds": 15
+        }
+      },
+      "neutral_f1": {
+        "baseline": {
+          "mean": 0.2982508725841587,
+          "std": 0.017463815020307208
+        },
+        "balanced": {
+          "mean": 0.4216792059848928,
+          "std": 0.02425025698125056
+        },
+        "paired_diff_b_minus_a": {
+          "mean": 0.12342833340073407,
+          "std": 0.025650602934667838,
+          "min": 0.07820720356131122,
+          "max": 0.1709103592605511,
+          "wins": 15,
+          "ties": 0,
+          "losses": 0,
+          "n_folds": 15
+        }
+      },
+      "positive_precision": {
+        "baseline": {
+          "mean": 0.8595766193851466,
+          "std": 0.0038261740487369137
+        },
+        "balanced": {
+          "mean": 0.9486877678589104,
+          "std": 0.004732731471165197
+        },
+        "paired_diff_b_minus_a": {
+          "mean": 0.08911114847376357,
+          "std": 0.005683708166165607,
+          "min": 0.07886420734415156,
+          "max": 0.0982459202607372,
+          "wins": 15,
+          "ties": 0,
+          "losses": 0,
+          "n_folds": 15
+        }
+      },
+      "positive_recall": {
+        "baseline": {
+          "mean": 0.979121814571243,
+          "std": 0.0023598636081842536
+        },
+        "balanced": {
+          "mean": 0.8787442654684133,
+          "std": 0.007176209460181378
+        },
+        "paired_diff_b_minus_a": {
+          "mean": -0.10037754910282967,
+          "std": 0.005511989611479179,
+          "min": -0.11075268817204298,
+          "max": -0.0906485130777499,
+          "wins": 0,
+          "ties": 0,
+          "losses": 15,
+          "n_folds": 15
+        }
+      },
+      "positive_f1": {
+        "baseline": {
+          "mean": 0.9154560548085683,
+          "std": 0.0020668294585018407
+        },
+        "balanced": {
+          "mean": 0.9123646988327695,
+          "std": 0.005127521699040053
+        },
+        "paired_diff_b_minus_a": {
+          "mean": -0.00309135597579866,
+          "std": 0.0051055258611493355,
+          "min": -0.014631092729539219,
+          "max": 0.0071021313599614055,
+          "wins": 3,
+          "ties": 0,
+          "losses": 12,
+          "n_folds": 15
+        }
+      }
+    }
+  },
+  "decision_criteria": {
+    "criterion_1_macro_f1_gain": true,
+    "criterion_2_fold_wins": true,
+    "criterion_3_positive_f1_drop": true,
+    "all_passed": true
+  },
+  "verdict_note": "verdict is advisory; no model has been changed",
+  "error_analysis_oof_repeat0": {
+    "scope": "repeat-0 out-of-fold predictions on training set",
+    "true_class_distribution": {
+      "counts": {
+        "negative": 1895,
+        "neutral": 2258,
+        "positive": 13954
+      },
+      "percentages": {
+        "negative": 10.4655658032805,
+        "neutral": 12.470315347655603,
+        "positive": 77.0641188490639
+      }
+    },
+    "baseline": {
+      "confusion": {
+        "labels": [
+          "negative",
+          "neutral",
+          "positive"
+        ],
+        "counts": [
+          [
+            711,
+            391,
+            793
+          ],
+          [
+            311,
+            501,
+            1446
+          ],
+          [
+            81,
+            212,
+            13661
+          ]
+        ],
+        "row_normalized_pct": [
+          [
+            37.519788918205805,
+            20.633245382585752,
+            41.84696569920845
+          ],
+          [
+            13.773250664304694,
+            22.187776793622675,
+            64.03897254207263
+          ],
+          [
+            0.5804787157804214,
+            1.519277626487029,
+            97.90024365773255
+          ]
+        ],
+        "total_errors": 3234,
+        "top_3_confusion_pairs": [
+          {
+            "actual": "neutral",
+            "predicted": "positive",
+            "pair": "neutral_as_positive",
+            "count": 1446,
+            "share_of_errors_pct": 44.712430426716146
+          },
+          {
+            "actual": "negative",
+            "predicted": "positive",
+            "pair": "negative_as_positive",
+            "count": 793,
+            "share_of_errors_pct": 24.520717377860237
+          },
+          {
+            "actual": "negative",
+            "predicted": "neutral",
+            "pair": "negative_as_neutral",
+            "count": 391,
+            "share_of_errors_pct": 12.090290661719234
+          }
+        ]
+      },
+      "predicted_class_distribution": {
+        "counts": {
+          "negative": 1103,
+          "neutral": 1104,
+          "positive": 15900
+        },
+        "percentages": {
+          "negative": 6.091566797371183,
+          "neutral": 6.097089523388745,
+          "positive": 87.81134367924007
+        }
+      },
+      "error_rate_by_rating": {
+        "1": {
+          "total": 658,
+          "errors": 333,
+          "error_rate_pct": 50.607902735562305
+        },
+        "2": {
+          "total": 1237,
+          "errors": 851,
+          "error_rate_pct": 68.79547291835085
+        },
+        "3": {
+          "total": 2258,
+          "errors": 1757,
+          "error_rate_pct": 77.81222320637733
+        },
+        "4": {
+          "total": 3909,
+          "errors": 253,
+          "error_rate_pct": 6.472243540547455
+        },
+        "5": {
+          "total": 10045,
+          "errors": 40,
+          "error_rate_pct": 0.3982080637132902
+        }
+      },
+      "mean_neutral_prob_by_rating": {
+        "1": 0.259833031308253,
+        "2": 0.29918920486596484,
+        "3": 0.28326133205255144,
+        "4": 0.13298925081979016,
+        "5": 0.05183838638520505
+      },
+      "error_rate_by_word_quartile": {
+        "Q1": {
+          "total": 4527,
+          "errors": 625,
+          "error_rate_pct": 13.806052573448198,
+          "min_words": 2,
+          "max_words": 36
+        },
+        "Q2": {
+          "total": 4527,
+          "errors": 802,
+          "error_rate_pct": 17.71592666224873,
+          "min_words": 36,
+          "max_words": 59
+        },
+        "Q3": {
+          "total": 4526,
+          "errors": 869,
+          "error_rate_pct": 19.200176756517898,
+          "min_words": 59,
+          "max_words": 88
+        },
+        "Q4": {
+          "total": 4527,
+          "errors": 938,
+          "error_rate_pct": 20.720123702231056,
+          "min_words": 88,
+          "max_words": 115
+        }
+      }
+    },
+    "balanced": {
+      "confusion": {
+        "labels": [
+          "negative",
+          "neutral",
+          "positive"
+        ],
+        "counts": [
+          [
+            1099,
+            632,
+            164
+          ],
+          [
+            641,
+            1095,
+            522
+          ],
+          [
+            439,
+            1246,
+            12269
+          ]
+        ],
+        "row_normalized_pct": [
+          [
+            57.99472295514512,
+            33.3509234828496,
+            8.654353562005277
+          ],
+          [
+            28.387953941541188,
+            48.49424269264836,
+            23.117803365810452
+          ],
+          [
+            3.1460513114519135,
+            8.929339257560557,
+            87.92460943098753
+          ]
+        ],
+        "total_errors": 3644,
+        "top_3_confusion_pairs": [
+          {
+            "actual": "positive",
+            "predicted": "neutral",
+            "pair": "positive_as_neutral",
+            "count": 1246,
+            "share_of_errors_pct": 34.19319429198683
+          },
+          {
+            "actual": "neutral",
+            "predicted": "negative",
+            "pair": "neutral_as_negative",
+            "count": 641,
+            "share_of_errors_pct": 17.590559824368825
+          },
+          {
+            "actual": "negative",
+            "predicted": "neutral",
+            "pair": "negative_as_neutral",
+            "count": 632,
+            "share_of_errors_pct": 17.34357848518112
+          }
+        ]
+      },
+      "predicted_class_distribution": {
+        "counts": {
+          "negative": 2179,
+          "neutral": 2973,
+          "positive": 12955
+        },
+        "percentages": {
+          "negative": 12.034019992268185,
+          "neutral": 16.419064450212627,
+          "positive": 71.54691555751918
+        }
+      },
+      "error_rate_by_rating": {
+        "1": {
+          "total": 658,
+          "errors": 204,
+          "error_rate_pct": 31.00303951367781
+        },
+        "2": {
+          "total": 1237,
+          "errors": 592,
+          "error_rate_pct": 47.85772029102668
+        },
+        "3": {
+          "total": 2258,
+          "errors": 1163,
+          "error_rate_pct": 51.505757307351644
+        },
+        "4": {
+          "total": 3909,
+          "errors": 1138,
+          "error_rate_pct": 29.112304937324122
+        },
+        "5": {
+          "total": 10045,
+          "errors": 547,
+          "error_rate_pct": 5.445495271279244
+        }
+      },
+      "mean_neutral_prob_by_rating": {
+        "1": 0.29908361217712076,
+        "2": 0.38192113451904824,
+        "3": 0.42352080195543224,
+        "4": 0.27480153831611015,
+        "5": 0.1320895656802236
+      },
+      "error_rate_by_word_quartile": {
+        "Q1": {
+          "total": 4527,
+          "errors": 683,
+          "error_rate_pct": 15.087254252264193,
+          "min_words": 2,
+          "max_words": 36
+        },
+        "Q2": {
+          "total": 4527,
+          "errors": 860,
+          "error_rate_pct": 18.997128341064723,
+          "min_words": 36,
+          "max_words": 59
+        },
+        "Q3": {
+          "total": 4526,
+          "errors": 917,
+          "error_rate_pct": 20.26071586389748,
+          "min_words": 59,
+          "max_words": 88
+        },
+        "Q4": {
+          "total": 4527,
+          "errors": 1184,
+          "error_rate_pct": 26.15418599514027,
+          "min_words": 88,
+          "max_words": 115
+        }
+      }
+    }
+  }
+}

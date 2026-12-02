@@ -1,0 +1,968 @@
+{
+  "experiment": "exp02_tfidf",
+  "question": "Do TF-IDF parameter changes improve Logistic Regression macro-F1 over orig_lr_baseline and balanced_lr_baseline without unacceptable positive-F1 loss?",
+  "cv_design": {
+    "n_splits": 5,
+    "n_repeats": 3,
+    "total_folds": 15,
+    "random_state": 42,
+    "training_samples": 18107,
+    "held_out_test_samples_verified_untouched": 4527
+  },
+  "configurations": [
+    {
+      "name": "orig_lr_baseline",
+      "varied_factor": "baseline_unweighted",
+      "class_weight": null,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "max_df": 0.95,
+      "max_features": 20000,
+      "sublinear_tf": true
+    },
+    {
+      "name": "balanced_lr_baseline",
+      "varied_factor": "baseline_balanced",
+      "class_weight": "balanced",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "max_df": 0.95,
+      "max_features": 20000,
+      "sublinear_tf": true
+    },
+    {
+      "name": "ngram_1_1",
+      "varied_factor": "ngram_range",
+      "class_weight": "balanced",
+      "ngram_range": [
+        1,
+        1
+      ],
+      "min_df": 2,
+      "max_df": 0.95,
+      "max_features": 20000,
+      "sublinear_tf": true
+    },
+    {
+      "name": "min_df_1",
+      "varied_factor": "min_df",
+      "class_weight": "balanced",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 1,
+      "max_df": 0.95,
+      "max_features": 20000,
+      "sublinear_tf": true
+    },
+    {
+      "name": "min_df_3",
+      "varied_factor": "min_df",
+      "class_weight": "balanced",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 3,
+      "max_df": 0.95,
+      "max_features": 20000,
+      "sublinear_tf": true
+    },
+    {
+      "name": "min_df_5",
+      "varied_factor": "min_df",
+      "class_weight": "balanced",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 5,
+      "max_df": 0.95,
+      "max_features": 20000,
+      "sublinear_tf": true
+    },
+    {
+      "name": "max_df_090",
+      "varied_factor": "max_df",
+      "class_weight": "balanced",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "max_df": 0.9,
+      "max_features": 20000,
+      "sublinear_tf": true
+    },
+    {
+      "name": "max_df_100",
+      "varied_factor": "max_df",
+      "class_weight": "balanced",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "max_df": 1.0,
+      "max_features": 20000,
+      "sublinear_tf": true
+    },
+    {
+      "name": "sublinear_tf_false",
+      "varied_factor": "sublinear_tf",
+      "class_weight": "balanced",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "max_df": 0.95,
+      "max_features": 20000,
+      "sublinear_tf": false
+    },
+    {
+      "name": "max_features_10000",
+      "varied_factor": "max_features",
+      "class_weight": "balanced",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "max_df": 0.95,
+      "max_features": 10000,
+      "sublinear_tf": true
+    },
+    {
+      "name": "max_features_30000",
+      "varied_factor": "max_features",
+      "class_weight": "balanced",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "max_df": 0.95,
+      "max_features": 30000,
+      "sublinear_tf": true
+    }
+  ],
+  "configuration_summaries": {
+    "orig_lr_baseline": {
+      "accuracy": {
+        "mean": 0.8221499756034866,
+        "std": 0.003494161110429486
+      },
+      "macro_f1": {
+        "mean": 0.5647259631586169,
+        "std": 0.011457098986876836
+      },
+      "weighted_f1": {
+        "mean": 0.792964848056431,
+        "std": 0.004914187526563733
+      },
+      "fit_time_seconds": {
+        "mean": 2.5623731133333725,
+        "std": 0.22207139640225956
+      },
+      "vocabulary_size": {
+        "mean": 20000.0,
+        "std": 0.0
+      },
+      "negative_precision": {
+        "mean": 0.6495225928100392,
+        "std": 0.02557177143537968
+      },
+      "negative_recall": {
+        "mean": 0.3817062445030783,
+        "std": 0.025143543850312602
+      },
+      "negative_f1": {
+        "mean": 0.48047096208312345,
+        "std": 0.023830981511180363
+      },
+      "neutral_precision": {
+        "mean": 0.4563605714152533,
+        "std": 0.025682290115837413
+      },
+      "neutral_recall": {
+        "mean": 0.22173341443792555,
+        "std": 0.015009176567633599
+      },
+      "neutral_f1": {
+        "mean": 0.2982508725841587,
+        "std": 0.017463815020307208
+      },
+      "positive_precision": {
+        "mean": 0.8595766193851466,
+        "std": 0.0038261740487369137
+      },
+      "positive_recall": {
+        "mean": 0.979121814571243,
+        "std": 0.0023598636081842536
+      },
+      "positive_f1": {
+        "mean": 0.9154560548085683,
+        "std": 0.0020668294585018407
+      }
+    },
+    "balanced_lr_baseline": {
+      "accuracy": {
+        "mean": 0.7995799905992471,
+        "std": 0.009015840610618643
+      },
+      "macro_f1": {
+        "mean": 0.6257474508150863,
+        "std": 0.014458069282074257
+      },
+      "weighted_f1": {
+        "mean": 0.8125393732419608,
+        "std": 0.007879771502654806
+      },
+      "fit_time_seconds": {
+        "mean": 3.0719394266666615,
+        "std": 0.3179353126093537
+      },
+      "vocabulary_size": {
+        "mean": 20000.0,
+        "std": 0.0
+      },
+      "negative_precision": {
+        "mean": 0.5076237990739051,
+        "std": 0.021231140171540912
+      },
+      "negative_recall": {
+        "mean": 0.5848724714160071,
+        "std": 0.02717745190852054
+      },
+      "negative_f1": {
+        "mean": 0.5431984476275963,
+        "std": 0.01971318403158632
+      },
+      "neutral_precision": {
+        "mean": 0.36986943693047986,
+        "std": 0.022146418023573138
+      },
+      "neutral_recall": {
+        "mean": 0.4905539312834801,
+        "std": 0.0285489963806255
+      },
+      "neutral_f1": {
+        "mean": 0.4216792059848928,
+        "std": 0.02425025698125056
+      },
+      "positive_precision": {
+        "mean": 0.9486877678589104,
+        "std": 0.004732731471165197
+      },
+      "positive_recall": {
+        "mean": 0.8787442654684133,
+        "std": 0.007176209460181378
+      },
+      "positive_f1": {
+        "mean": 0.9123646988327695,
+        "std": 0.005127521699040053
+      }
+    },
+    "ngram_1_1": {
+      "accuracy": {
+        "mean": 0.7666648926520363,
+        "std": 0.006778610109754537
+      },
+      "macro_f1": {
+        "mean": 0.5998290780156623,
+        "std": 0.01054420238931199
+      },
+      "weighted_f1": {
+        "mean": 0.7884456529352626,
+        "std": 0.005238359008994203
+      },
+      "fit_time_seconds": {
+        "mean": 1.4956515466667648,
+        "std": 0.13349821110890053
+      },
+      "vocabulary_size": {
+        "mean": 5142.333333333333,
+        "std": 23.14447378245327
+      },
+      "negative_precision": {
+        "mean": 0.4581903216650618,
+        "std": 0.017662919365939563
+      },
+      "negative_recall": {
+        "mean": 0.5927880386983289,
+        "std": 0.02791755993810557
+      },
+      "negative_f1": {
+        "mean": 0.5167499908028409,
+        "std": 0.020386987078131066
+      },
+      "neutral_precision": {
+        "mean": 0.32645210023600235,
+        "std": 0.013712213316200667
+      },
+      "neutral_recall": {
+        "mean": 0.4954231501285246,
+        "std": 0.013779086881705966
+      },
+      "neutral_f1": {
+        "mean": 0.3934822081030044,
+        "std": 0.013335472903306052
+      },
+      "positive_precision": {
+        "mean": 0.9521778535786696,
+        "std": 0.004691169972892565
+      },
+      "positive_recall": {
+        "mean": 0.8341695165421197,
+        "std": 0.006217187294340579
+      },
+      "positive_f1": {
+        "mean": 0.8892550351411416,
+        "std": 0.0035496452370483112
+      }
+    },
+    "min_df_1": {
+      "accuracy": {
+        "mean": 0.799082961514608,
+        "std": 0.0085680447515639
+      },
+      "macro_f1": {
+        "mean": 0.6247994715511861,
+        "std": 0.014975469047392213
+      },
+      "weighted_f1": {
+        "mean": 0.8120660947439037,
+        "std": 0.0075519602321430825
+      },
+      "fit_time_seconds": {
+        "mean": 2.9582093533334044,
+        "std": 0.49048645179417516
+      },
+      "vocabulary_size": {
+        "mean": 20000.0,
+        "std": 0.0
+      },
+      "negative_precision": {
+        "mean": 0.5075159327419677,
+        "std": 0.02168799491045627
+      },
+      "negative_recall": {
+        "mean": 0.5827616534740546,
+        "std": 0.028485337204572646
+      },
+      "negative_f1": {
+        "mean": 0.5421946596426304,
+        "std": 0.020385016408373972
+      },
+      "neutral_precision": {
+        "mean": 0.3681367555705564,
+        "std": 0.02234192158588609
+      },
+      "neutral_recall": {
+        "mean": 0.48922617062051554,
+        "std": 0.030973462285807885
+      },
+      "neutral_f1": {
+        "mean": 0.42005378463343823,
+        "std": 0.025202224118837185
+      },
+      "positive_precision": {
+        "mean": 0.9483920628257178,
+        "std": 0.0047464368343566425
+      },
+      "positive_recall": {
+        "mean": 0.8786008363629983,
+        "std": 0.006627299238924754
+      },
+      "positive_f1": {
+        "mean": 0.9121499703774898,
+        "std": 0.0046359949126260225
+      }
+    },
+    "min_df_3": {
+      "accuracy": {
+        "mean": 0.7993223670763623,
+        "std": 0.009451832476771903
+      },
+      "macro_f1": {
+        "mean": 0.6250934352509926,
+        "std": 0.015667009942212085
+      },
+      "weighted_f1": {
+        "mean": 0.8122937002034212,
+        "std": 0.008153534493501053
+      },
+      "fit_time_seconds": {
+        "mean": 2.7709935133333903,
+        "std": 0.47705234569113286
+      },
+      "vocabulary_size": {
+        "mean": 20000.0,
+        "std": 0.0
+      },
+      "negative_precision": {
+        "mean": 0.507353069255693,
+        "std": 0.02269049862131022
+      },
+      "negative_recall": {
+        "mean": 0.5797713280562885,
+        "std": 0.027573446073977877
+      },
+      "negative_f1": {
+        "mean": 0.5408620075649283,
+        "std": 0.0213391524454387
+      },
+      "neutral_precision": {
+        "mean": 0.36958079521206116,
+        "std": 0.023451909818227392
+      },
+      "neutral_recall": {
+        "mean": 0.49232678609971947,
+        "std": 0.0299867536949277
+      },
+      "neutral_f1": {
+        "mean": 0.4221274285428617,
+        "std": 0.025495301039093955
+      },
+      "positive_precision": {
+        "mean": 0.9484500638962375,
+        "std": 0.004594842022303828
+      },
+      "positive_recall": {
+        "mean": 0.878815950056227,
+        "std": 0.007375713757146445
+      },
+      "positive_f1": {
+        "mean": 0.9122908696451877,
+        "std": 0.0049952439591254725
+      }
+    },
+    "min_df_5": {
+      "accuracy": {
+        "mean": 0.7989908855804788,
+        "std": 0.009122634809800871
+      },
+      "macro_f1": {
+        "mean": 0.6255762361785633,
+        "std": 0.014452954334813117
+      },
+      "weighted_f1": {
+        "mean": 0.8121933751593045,
+        "std": 0.007899011192689757
+      },
+      "fit_time_seconds": {
+        "mean": 2.57799222666672,
+        "std": 0.30054752401008467
+      },
+      "vocabulary_size": {
+        "mean": 16994.0,
+        "std": 42.22050957261682
+      },
+      "negative_precision": {
+        "mean": 0.5072450531533577,
+        "std": 0.021941371016200212
+      },
+      "negative_recall": {
+        "mean": 0.5836411609498682,
+        "std": 0.026332400949603485
+      },
+      "negative_f1": {
+        "mean": 0.5424819748595945,
+        "std": 0.020303937258596604
+      },
+      "neutral_precision": {
+        "mean": 0.3693025434463554,
+        "std": 0.02212669388448904
+      },
+      "neutral_recall": {
+        "mean": 0.49335792633871633,
+        "std": 0.029071493433925247
+      },
+      "neutral_f1": {
+        "mean": 0.42234075818217004,
+        "std": 0.024417205065386548
+      },
+      "positive_precision": {
+        "mean": 0.9489251091868539,
+        "std": 0.004747848104455441
+      },
+      "positive_recall": {
+        "mean": 0.8776931654785585,
+        "std": 0.007338329371216916
+      },
+      "positive_f1": {
+        "mean": 0.9119059754939252,
+        "std": 0.005129931354607913
+      }
+    },
+    "max_df_090": {
+      "accuracy": {
+        "mean": 0.7995799905992471,
+        "std": 0.009015840610618643
+      },
+      "macro_f1": {
+        "mean": 0.6257474508150863,
+        "std": 0.014458069282074257
+      },
+      "weighted_f1": {
+        "mean": 0.8125393732419608,
+        "std": 0.007879771502654806
+      },
+      "fit_time_seconds": {
+        "mean": 1.8590842333332753,
+        "std": 0.4844057516799745
+      },
+      "vocabulary_size": {
+        "mean": 20000.0,
+        "std": 0.0
+      },
+      "negative_precision": {
+        "mean": 0.5076237990739051,
+        "std": 0.021231140171540912
+      },
+      "negative_recall": {
+        "mean": 0.5848724714160071,
+        "std": 0.02717745190852054
+      },
+      "negative_f1": {
+        "mean": 0.5431984476275963,
+        "std": 0.01971318403158632
+      },
+      "neutral_precision": {
+        "mean": 0.36986943693047986,
+        "std": 0.022146418023573138
+      },
+      "neutral_recall": {
+        "mean": 0.4905539312834801,
+        "std": 0.0285489963806255
+      },
+      "neutral_f1": {
+        "mean": 0.4216792059848928,
+        "std": 0.02425025698125056
+      },
+      "positive_precision": {
+        "mean": 0.9486877678589104,
+        "std": 0.004732731471165197
+      },
+      "positive_recall": {
+        "mean": 0.8787442654684133,
+        "std": 0.007176209460181378
+      },
+      "positive_f1": {
+        "mean": 0.9123646988327695,
+        "std": 0.005127521699040053
+      }
+    },
+    "max_df_100": {
+      "accuracy": {
+        "mean": 0.7995799905992471,
+        "std": 0.009015840610618643
+      },
+      "macro_f1": {
+        "mean": 0.6257474508150863,
+        "std": 0.014458069282074257
+      },
+      "weighted_f1": {
+        "mean": 0.8125393732419608,
+        "std": 0.007879771502654806
+      },
+      "fit_time_seconds": {
+        "mean": 2.022132620000048,
+        "std": 0.6054720148518223
+      },
+      "vocabulary_size": {
+        "mean": 20000.0,
+        "std": 0.0
+      },
+      "negative_precision": {
+        "mean": 0.5076237990739051,
+        "std": 0.021231140171540912
+      },
+      "negative_recall": {
+        "mean": 0.5848724714160071,
+        "std": 0.02717745190852054
+      },
+      "negative_f1": {
+        "mean": 0.5431984476275963,
+        "std": 0.01971318403158632
+      },
+      "neutral_precision": {
+        "mean": 0.36986943693047986,
+        "std": 0.022146418023573138
+      },
+      "neutral_recall": {
+        "mean": 0.4905539312834801,
+        "std": 0.0285489963806255
+      },
+      "neutral_f1": {
+        "mean": 0.4216792059848928,
+        "std": 0.02425025698125056
+      },
+      "positive_precision": {
+        "mean": 0.9486877678589104,
+        "std": 0.004732731471165197
+      },
+      "positive_recall": {
+        "mean": 0.8787442654684133,
+        "std": 0.007176209460181378
+      },
+      "positive_f1": {
+        "mean": 0.9123646988327695,
+        "std": 0.005127521699040053
+      }
+    },
+    "sublinear_tf_false": {
+      "accuracy": {
+        "mean": 0.7982177354393175,
+        "std": 0.009168827155969256
+      },
+      "macro_f1": {
+        "mean": 0.6242700525487718,
+        "std": 0.014692129482086435
+      },
+      "weighted_f1": {
+        "mean": 0.8114880971775256,
+        "std": 0.007896281721169159
+      },
+      "fit_time_seconds": {
+        "mean": 2.3532846000000065,
+        "std": 0.5651027046501226
+      },
+      "vocabulary_size": {
+        "mean": 20000.0,
+        "std": 0.0
+      },
+      "negative_precision": {
+        "mean": 0.5039951438935689,
+        "std": 0.0199374239089966
+      },
+      "negative_recall": {
+        "mean": 0.5829375549692172,
+        "std": 0.027806905377116456
+      },
+      "negative_f1": {
+        "mean": 0.5403362751931344,
+        "std": 0.020009559278435472
+      },
+      "neutral_precision": {
+        "mean": 0.3684750599232775,
+        "std": 0.022429683127882075
+      },
+      "neutral_recall": {
+        "mean": 0.49114357475030895,
+        "std": 0.02684131369543886
+      },
+      "neutral_f1": {
+        "mean": 0.42096989477276325,
+        "std": 0.023645931953485282
+      },
+      "positive_precision": {
+        "mean": 0.9487017013003393,
+        "std": 0.0046637129399393655
+      },
+      "positive_recall": {
+        "mean": 0.8771437976736113,
+        "std": 0.007494743410736955
+      },
+      "positive_f1": {
+        "mean": 0.9115039876804177,
+        "std": 0.005007698890108027
+      }
+    },
+    "max_features_10000": {
+      "accuracy": {
+        "mean": 0.7948489070722845,
+        "std": 0.009555562112894992
+      },
+      "macro_f1": {
+        "mean": 0.6223533366270096,
+        "std": 0.015527038951515028
+      },
+      "weighted_f1": {
+        "mean": 0.8095082743249499,
+        "std": 0.008087416427601074
+      },
+      "fit_time_seconds": {
+        "mean": 2.1406583666666847,
+        "std": 0.501691688546576
+      },
+      "vocabulary_size": {
+        "mean": 10000.0,
+        "std": 0.0
+      },
+      "negative_precision": {
+        "mean": 0.49709790005498444,
+        "std": 0.022891408955300712
+      },
+      "negative_recall": {
+        "mean": 0.5889182058047493,
+        "std": 0.029937970875072
+      },
+      "negative_f1": {
+        "mean": 0.5388442989898713,
+        "std": 0.022705234369838966
+      },
+      "neutral_precision": {
+        "mean": 0.3633766624782501,
+        "std": 0.02201594042399546
+      },
+      "neutral_recall": {
+        "mean": 0.49409113801516136,
+        "std": 0.02396197519314814
+      },
+      "neutral_f1": {
+        "mean": 0.41871344484297646,
+        "std": 0.022788920978506266
+      },
+      "positive_precision": {
+        "mean": 0.9510302658551049,
+        "std": 0.004070558867225655
+      },
+      "positive_recall": {
+        "mean": 0.8714824103931951,
+        "std": 0.007603429719572873
+      },
+      "positive_f1": {
+        "mean": 0.9095022660481814,
+        "std": 0.004752239922635794
+      }
+    },
+    "max_features_30000": {
+      "accuracy": {
+        "mean": 0.8011264027105724,
+        "std": 0.007625490878570401
+      },
+      "macro_f1": {
+        "mean": 0.6267342202172042,
+        "std": 0.012894070730983106
+      },
+      "weighted_f1": {
+        "mean": 0.813463634997672,
+        "std": 0.006664067605321389
+      },
+      "fit_time_seconds": {
+        "mean": 2.9767055666665936,
+        "std": 0.19950539131067588
+      },
+      "vocabulary_size": {
+        "mean": 30000.0,
+        "std": 0.0
+      },
+      "negative_precision": {
+        "mean": 0.511740797523338,
+        "std": 0.0216190376938418
+      },
+      "negative_recall": {
+        "mean": 0.5802990325417766,
+        "std": 0.024315069979464334
+      },
+      "negative_f1": {
+        "mean": 0.543532925530848,
+        "std": 0.018072272001457102
+      },
+      "neutral_precision": {
+        "mean": 0.3724323502795988,
+        "std": 0.018822742504817767
+      },
+      "neutral_recall": {
+        "mean": 0.49085055170744785,
+        "std": 0.026450186098235646
+      },
+      "neutral_f1": {
+        "mean": 0.4234351079595206,
+        "std": 0.021058396830759035
+      },
+      "positive_precision": {
+        "mean": 0.9475705920750281,
+        "std": 0.0047227139029453954
+      },
+      "positive_recall": {
+        "mean": 0.8813241657880532,
+        "std": 0.006257978443132417
+      },
+      "positive_f1": {
+        "mean": 0.9132346271612438,
+        "std": 0.00438172088787605
+      }
+    }
+  },
+  "best_configuration_overall_by_macro_f1": "max_features_30000",
+  "best_non_reference_tfidf_variant": "max_features_30000",
+  "decision_criteria_thresholds": {
+    "min_macro_f1_gain": 0.01,
+    "min_fold_wins": 12,
+    "max_positive_f1_drop": 0.03
+  },
+  "decision_criteria_vs_balanced_lr_baseline": {
+    "ngram_1_1": {
+      "criterion_1_macro_f1_gain": false,
+      "criterion_2_fold_wins": false,
+      "criterion_3_positive_f1_drop": true,
+      "all_passed": false
+    },
+    "min_df_1": {
+      "criterion_1_macro_f1_gain": false,
+      "criterion_2_fold_wins": false,
+      "criterion_3_positive_f1_drop": true,
+      "all_passed": false
+    },
+    "min_df_3": {
+      "criterion_1_macro_f1_gain": false,
+      "criterion_2_fold_wins": false,
+      "criterion_3_positive_f1_drop": true,
+      "all_passed": false
+    },
+    "min_df_5": {
+      "criterion_1_macro_f1_gain": false,
+      "criterion_2_fold_wins": false,
+      "criterion_3_positive_f1_drop": true,
+      "all_passed": false
+    },
+    "max_df_090": {
+      "criterion_1_macro_f1_gain": false,
+      "criterion_2_fold_wins": false,
+      "criterion_3_positive_f1_drop": true,
+      "all_passed": false
+    },
+    "max_df_100": {
+      "criterion_1_macro_f1_gain": false,
+      "criterion_2_fold_wins": false,
+      "criterion_3_positive_f1_drop": true,
+      "all_passed": false
+    },
+    "sublinear_tf_false": {
+      "criterion_1_macro_f1_gain": false,
+      "criterion_2_fold_wins": false,
+      "criterion_3_positive_f1_drop": true,
+      "all_passed": false
+    },
+    "max_features_10000": {
+      "criterion_1_macro_f1_gain": false,
+      "criterion_2_fold_wins": false,
+      "criterion_3_positive_f1_drop": true,
+      "all_passed": false
+    },
+    "max_features_30000": {
+      "criterion_1_macro_f1_gain": false,
+      "criterion_2_fold_wins": false,
+      "criterion_3_positive_f1_drop": true,
+      "all_passed": false
+    }
+  },
+  "decision_criteria_vs_orig_lr_baseline": {
+    "balanced_lr_baseline": {
+      "criterion_1_macro_f1_gain": true,
+      "criterion_2_fold_wins": true,
+      "criterion_3_positive_f1_drop": true,
+      "all_passed": true
+    },
+    "ngram_1_1": {
+      "criterion_1_macro_f1_gain": true,
+      "criterion_2_fold_wins": true,
+      "criterion_3_positive_f1_drop": true,
+      "all_passed": true
+    },
+    "min_df_1": {
+      "criterion_1_macro_f1_gain": true,
+      "criterion_2_fold_wins": true,
+      "criterion_3_positive_f1_drop": true,
+      "all_passed": true
+    },
+    "min_df_3": {
+      "criterion_1_macro_f1_gain": true,
+      "criterion_2_fold_wins": true,
+      "criterion_3_positive_f1_drop": true,
+      "all_passed": true
+    },
+    "min_df_5": {
+      "criterion_1_macro_f1_gain": true,
+      "criterion_2_fold_wins": true,
+      "criterion_3_positive_f1_drop": true,
+      "all_passed": true
+    },
+    "max_df_090": {
+      "criterion_1_macro_f1_gain": true,
+      "criterion_2_fold_wins": true,
+      "criterion_3_positive_f1_drop": true,
+      "all_passed": true
+    },
+    "max_df_100": {
+      "criterion_1_macro_f1_gain": true,
+      "criterion_2_fold_wins": true,
+      "criterion_3_positive_f1_drop": true,
+      "all_passed": true
+    },
+    "sublinear_tf_false": {
+      "criterion_1_macro_f1_gain": true,
+      "criterion_2_fold_wins": true,
+      "criterion_3_positive_f1_drop": true,
+      "all_passed": true
+    },
+    "max_features_10000": {
+      "criterion_1_macro_f1_gain": true,
+      "criterion_2_fold_wins": true,
+      "criterion_3_positive_f1_drop": true,
+      "all_passed": true
+    },
+    "max_features_30000": {
+      "criterion_1_macro_f1_gain": true,
+      "criterion_2_fold_wins": true,
+      "criterion_3_positive_f1_drop": true,
+      "all_passed": true
+    }
+  },
+  "duplicate_text_audit": {
+    "split_parameters": {
+      "text_column": "text_normalized",
+      "target_column": "sentiment",
+      "test_size": 0.2,
+      "random_state": 42
+    },
+    "train_rows": 18107,
+    "test_rows": 4527,
+    "cross_split_overlapping_normalized_texts": 1,
+    "train_rows_in_overlap": 1,
+    "test_rows_in_overlap": 1,
+    "test_overlap_share_pct": 0.02208968411751712,
+    "within_train_duplicate_normalized_extra_rows": 2,
+    "within_train_duplicate_normalized_groups": 2,
+    "within_test_duplicate_normalized_extra_rows": 0,
+    "overlapping_train_records": [
+      {
+        "review_id": 6290,
+        "Clothing ID": 903,
+        "Age": 35,
+        "Title": "Pretty shirt, not the right body type",
+        "Rating": 3,
+        "sentiment": "neutral",
+        "Department Name": "Tops",
+        "Class Name": "Fine gauge",
+        "Review Text": "This shirt is beautiful, however i thought that it was made of a softer, lighter material. it is, instead, made of a thick, heavy material that was unflattering for my shape. ( short torso ann's large bust) it made me look boxy and chunky in the middle. sadly, i'll be returning it.",
+        "text_normalized": "shirt beautiful however think make soft light material instead make thick heavy material unflattering shape short torso ann large bust make look boxy chunky middle sadly return"
+      }
+    ],
+    "overlapping_test_records": [
+      {
+        "review_id": 22071,
+        "Clothing ID": 895,
+        "Age": 35,
+        "Title": "Nice shirt, wrong body type",
+        "Rating": 3,
+        "sentiment": "neutral",
+        "Department Name": "Tops",
+        "Class Name": "Fine gauge",
+        "Review Text": "This shirt is beautiful, however i thought that it was made of a softer, lighter material. it is, instead, made of a thick, heavy material that was unflattering for my shape. ( short torso ann's large bust) it made me look boxy and chunky in the middle. sadly, i'll be returning",
+        "text_normalized": "shirt beautiful however think make soft light material instead make thick heavy material unflattering shape short torso ann large bust make look boxy chunky middle sadly return"
+      }
+    ]
+  },
+  "verdict_note": "advisory only; no saved model has been modified"
+}
